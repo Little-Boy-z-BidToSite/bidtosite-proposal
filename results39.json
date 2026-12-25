@@ -1,0 +1,2393 @@
+{
+  "cases": [
+    {
+      "name": "baseline",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "800 tấn × 75.000 đ/tấn",
+        "fee": 60000000,
+        "profit": 190000000,
+        "margin": "3,8%",
+        "need": 10,
+        "gap": 2,
+        "vt": "60.000.000 đ",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Lãi 190.000.000 đ · Biên 3,8%",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.28,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.315,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "fee": [
+          "DEVIATION"
+        ],
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "included",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Đã bao gồm phí trung chuyển",
+        "scope": "included",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "Đã nằm trong giá",
+        "fee": 0,
+        "profit": 250000000,
+        "margin": "5%",
+        "need": 10,
+        "gap": 2,
+        "vt": "0 đ",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Lãi 250.000.000 đ · Biên 5%",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.28,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.315,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "fee": [
+          "PASS"
+        ],
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "owner",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Chủ đầu tư chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Chủ đầu tư",
+        "question": "Tình huống mô phỏng · 4 — Chủ đầu tư chịu phí. Xe có vào thẳng được và ai xác nhận phần chủ đầu tư thanh toán? Sang tải tại đâu?",
+        "reason": "Chủ đầu tư chịu phí",
+        "fee": 0,
+        "profit": 250000000,
+        "margin": "5%",
+        "need": 10,
+        "gap": 2,
+        "vt": "0 đ",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Lãi 250.000.000 đ · Biên 5%",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.2759,
+          "COMPLIANT"
+        ],
+        [
+          "21",
+          0.2762,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "fee": [
+          "PASS"
+        ],
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "direct",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "direct",
+        "depot": "",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không?",
+        "reason": "Giao thẳng",
+        "fee": 0,
+        "profit": 250000000,
+        "margin": "5%",
+        "need": 10,
+        "gap": 2,
+        "vt": "0 đ",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Lãi 250.000.000 đ · Biên 5%",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.283,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.3184,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "fee": [
+          "PASS"
+        ],
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "ambiguous",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Giao theo thỏa thuận",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "Phạm vi giá chưa rõ hoặc mâu thuẫn",
+        "fee": null,
+        "profit": null,
+        "margin": null,
+        "need": 10,
+        "gap": 2,
+        "vt": "Chờ xác minh",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Chưa tính biên lãi",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.2467,
+          "PARTIAL"
+        ],
+        [
+          "20",
+          0.315,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.178,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "unchecked",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": false,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "Cần xác minh hiện trường và chặng giao",
+        "fee": null,
+        "profit": null,
+        "margin": null,
+        "need": 10,
+        "gap": 2,
+        "vt": "Chờ xác minh",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Chưa tính biên lãi",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.2795,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.3143,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2011,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "different leg",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá C–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "Kiểm tra phiên bản, chặng, đơn vị và xác nhận giá",
+        "fee": null,
+        "profit": null,
+        "margin": null,
+        "need": 10,
+        "gap": 2,
+        "vt": "Chờ xác minh",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Chưa tính biên lãi",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.28,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.315,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "expired",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-02",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "Kiểm tra phiên bản, chặng, đơn vị và xác nhận giá",
+        "fee": null,
+        "profit": null,
+        "margin": null,
+        "need": 10,
+        "gap": 2,
+        "vt": "Chờ xác minh",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Chưa tính biên lãi",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.28,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.315,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "different unit",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/m³",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "Kiểm tra phiên bản, chặng, đơn vị và xác nhận giá",
+        "fee": null,
+        "profit": null,
+        "margin": null,
+        "need": 10,
+        "gap": 2,
+        "vt": "Chờ xác minh",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Chưa tính biên lãi",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.28,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.315,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "conflict",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "included",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "Phạm vi giá chưa rõ hoặc mâu thuẫn",
+        "fee": null,
+        "profit": null,
+        "margin": null,
+        "need": 10,
+        "gap": 2,
+        "vt": "Chờ xác minh",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Chưa tính biên lãi",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.28,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.315,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "no stop",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "Thiếu điểm sang tải",
+        "fee": null,
+        "profit": null,
+        "margin": null,
+        "need": 10,
+        "gap": 2,
+        "vt": "Chờ xác minh",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Chưa tính biên lãi",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.283,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.3184,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "extra hour",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "31",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "800 tấn × 75.000 đ/tấn",
+        "fee": 60000000,
+        "profit": 190000000,
+        "margin": "3,8%",
+        "need": 11,
+        "gap": 3,
+        "vt": "60.000.000 đ",
+        "tc": "Thiếu 3 đêm",
+        "detail": "Lãi 190.000.000 đ · Biên 3,8%",
+        "work": "31 giờ ÷ 3 giờ/đêm · Cần 11 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.28,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.315,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "fee": [
+          "DEVIATION"
+        ],
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "longer night",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "4",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "800 tấn × 75.000 đ/tấn",
+        "fee": 60000000,
+        "profit": 190000000,
+        "margin": "3,8%",
+        "need": 8,
+        "gap": 0,
+        "vt": "60.000.000 đ",
+        "tc": "Đủ đêm",
+        "detail": "Lãi 190.000.000 đ · Biên 3,8%",
+        "work": "30 giờ ÷ 4 giờ/đêm · Cần 8 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "20",
+          0.28,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.315,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2022,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "fee": [
+          "DEVIATION"
+        ],
+        "gap": [
+          "PASS"
+        ]
+      }
+    },
+    {
+      "name": "no permit",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "800 tấn × 75.000 đ/tấn",
+        "fee": 60000000,
+        "profit": 190000000,
+        "margin": "3,8%",
+        "need": null,
+        "gap": null,
+        "vt": "60.000.000 đ",
+        "tc": "Chờ xác minh",
+        "detail": "Lãi 190.000.000 đ · Biên 3,8%",
+        "work": "Cần căn cứ và giờ nguyên hợp lệ"
+      },
+      "PCM": [
+        [
+          "20",
+          0.28,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.315,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.1025,
+          "NON-COMPLIANT"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "fee": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "unconfirmed",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Nhà thầu chịu chi phí trung chuyển vật tư vào công trình.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": false
+      },
+      "output": {
+        "actor": "Nhà thầu",
+        "question": "Tình huống mô phỏng · 4 — Nhà thầu chịu phí. Xe có giao thẳng vào công trình được không? Sang tải tại đâu?",
+        "reason": "800 tấn × 75.000 đ/tấn",
+        "fee": 60000000,
+        "profit": 190000000,
+        "margin": "3,8%",
+        "need": null,
+        "gap": null,
+        "vt": "60.000.000 đ",
+        "tc": "Chờ xác minh",
+        "detail": "Lãi 190.000.000 đ · Biên 3,8%",
+        "work": "Cần căn cứ và giờ nguyên hợp lệ"
+      },
+      "PCM": [
+        [
+          "20",
+          0.2795,
+          "COMPLIANT"
+        ],
+        [
+          "20",
+          0.3143,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.1991,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "fee": [
+          "DEVIATION"
+        ]
+      }
+    },
+    {
+      "name": "missing payer",
+      "input": {
+        "source": "Tình huống mô phỏng",
+        "page": "4",
+        "clause": "Chưa rõ trách nhiệm trung chuyển.",
+        "location": "Cổng Đông",
+        "note": "Xe 15 tấn không qua được cổng, đã xác minh điểm chuyển.",
+        "evidence": "BB-02",
+        "access": "transfer",
+        "depot": "Bãi B",
+        "verified": true,
+        "leg": "Đá B–Đông",
+        "quoteLeg": "Đá B–Đông",
+        "version": "BG-01",
+        "current": "BG-01",
+        "quote": "Chưa bao gồm phí trung chuyển",
+        "scope": "excluded",
+        "checked": true,
+        "tons": "800",
+        "rate": "75000",
+        "unit": "đ/tấn",
+        "bid": "5000000000",
+        "base": "4750000000",
+        "permit": "PA-03 • ca đêm",
+        "hours": "30",
+        "limit": "3",
+        "nights": "8",
+        "hoursChecked": true
+      },
+      "output": {
+        "actor": "",
+        "question": "Tình huống mô phỏng · 4 — Cần xác minh bên chịu phí và vị trí điều khoản. Sang tải tại đâu?",
+        "reason": "Xác minh điều khoản và bên chịu phí",
+        "fee": null,
+        "profit": null,
+        "margin": null,
+        "need": 10,
+        "gap": 2,
+        "vt": "Chờ xác minh",
+        "tc": "Thiếu 2 đêm",
+        "detail": "Chưa tính biên lãi",
+        "work": "30 giờ ÷ 3 giờ/đêm · Cần 10 / có 8 đêm"
+      },
+      "PCM": [
+        [
+          "21",
+          0.2399,
+          "PARTIAL"
+        ],
+        [
+          "21",
+          0.2544,
+          "COMPLIANT"
+        ],
+        [
+          "22",
+          0.2217,
+          "PARTIAL"
+        ]
+      ],
+      "bidlint": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "structured": [
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "precomputed": {
+        "gap": [
+          "DEVIATION"
+        ]
+      }
+    }
+  ],
+  "stress": {
+    "after": [
+      {
+        "reject": [
+          "07",
+          "08+09"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "10"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "14"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "16"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "13+15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "10"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "14"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "16"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "13+15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "14"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "16"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "13+15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "14",
+          "16"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "14",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "14",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "14",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "14",
+          "13+15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "16",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "16",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "16",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "16",
+          "13+15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "20",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "20",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "20",
+          "13+15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "21",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "21",
+          "13+15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "22",
+          "13+15"
+        ],
+        "left": 7
+      }
+    ],
+    "before": [
+      {
+        "reject": [
+          "07",
+          "08+09"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "10"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "13"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "14"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "16"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "07",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "10"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "13"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "14"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "16"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "08+09",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "13"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "14"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "16"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "10",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "13",
+          "14"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "13",
+          "15"
+        ],
+        "left": 8
+      },
+      {
+        "reject": [
+          "13",
+          "16"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "13",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "13",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "13",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "14",
+          "15"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "14",
+          "16"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "14",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "14",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "14",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "15",
+          "16"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "15",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "15",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "15",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "16",
+          "20"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "16",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "16",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "20",
+          "21"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "20",
+          "22"
+        ],
+        "left": 7
+      },
+      {
+        "reject": [
+          "21",
+          "22"
+        ],
+        "left": 7
+      }
+    ],
+    "allTime": [
+      {
+        "reject": [
+          "07",
+          "08+09"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "07",
+          "10"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "07",
+          "14"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "07",
+          "16"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "07",
+          "20"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "07",
+          "21"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "07",
+          "13+15+22"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "08+09",
+          "10"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "08+09",
+          "14"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "08+09",
+          "16"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "08+09",
+          "20"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "08+09",
+          "21"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "08+09",
+          "13+15+22"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "10",
+          "14"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "10",
+          "16"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "10",
+          "20"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "10",
+          "21"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "10",
+          "13+15+22"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "14",
+          "16"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "14",
+          "20"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "14",
+          "21"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "14",
+          "13+15+22"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "16",
+          "20"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "16",
+          "21"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "16",
+          "13+15+22"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "20",
+          "21"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "20",
+          "13+15+22"
+        ],
+        "left": 6
+      },
+      {
+        "reject": [
+          "21",
+          "13+15+22"
+        ],
+        "left": 6
+      }
+    ]
+  }
+}
