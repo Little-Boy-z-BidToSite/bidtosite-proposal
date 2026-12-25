@@ -30,6 +30,8 @@ PCM ghép đúng mục ở 24/24 câu. Hai cột BidToSite đo số mục ứng 
 
 ## 3. Cách đếm khác biệt so với PCM
 
+**Mốc lịch sử.** Đối chiếu [bảng 12 việc và hai bộ xử lý](COMPARISON.md) cho bản vòng 1 mới nhất.
+
 Giữ nguyên [tám tác vụ ban đầu](TESTS.md) và nêu rõ hai tác vụ bổ sung cho cả hai bên. Không tính riêng từng ca, số phiên bản hay ngưỡng tiền thành tính năng mới.
 
 | Tác vụ nghiệp vụ | PCM | BidToSite |
