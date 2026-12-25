@@ -11,7 +11,7 @@ def checkout(arg, sha):
     subprocess.run(["git", "-C", str(repo), "diff", "--quiet", "HEAD", "--"], check=True)
     return repo
 
-app = checkout(sys.argv[1], "142ca506cde2afcb583c9a62d12eb96a7d9514ef")
+app = checkout(sys.argv[1], "cb737f4277c752a69dc32d2cbd0beb9e955de597")
 pcm = checkout(sys.argv[2], "0f7e329e7d858f84f5c1414dac494f7e3deda209")
 lint = checkout(sys.argv[3], "6e1b9592c0020283e356f1ae787ecd83343ba714")
 sys.path[:0] = [str(pcm), str(lint/"src")]

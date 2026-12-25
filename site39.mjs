@@ -5,7 +5,7 @@ import path from 'node:path'
 import {createRequire} from 'node:module'
 import {pathToFileURL} from 'node:url'
 const root=path.resolve(process.argv[2])
-assert.equal(execFileSync('git',['-C',root,'rev-parse','HEAD'],{encoding:'utf8'}).trim(),'142ca506cde2afcb583c9a62d12eb96a7d9514ef')
+assert.equal(execFileSync('git',['-C',root,'rev-parse','HEAD'],{encoding:'utf8'}).trim(),'cb737f4277c752a69dc32d2cbd0beb9e955de597')
 const req=createRequire(path.join(root,'package.json'))
 const {createServer}=await import(pathToFileURL(req.resolve('vite')).href)
 const server=await createServer({configFile:false,root,server:{middlewareMode:true,hmr:false,watch:null},optimizeDeps:{noDiscovery:true}})

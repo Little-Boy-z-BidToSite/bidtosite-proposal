@@ -2,7 +2,7 @@
 
 **Sau hai lần gộp và bác thêm hai việc, còn 7/20 = 35%.** Đây là tỷ trọng công việc tạo đầu ra khác cả hai bộ xử lý được thử theo cách nhóm định nghĩa. [BTC nêu ngưỡng ≥30%](https://vnptai.io/sovereign-intelligence-now) nhưng chưa xác nhận cách chia việc. Không dùng con số này để nói về cả thị trường hoặc dự báo điểm.
 
-[Chốt phương pháp](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/blob/f306147/PROTOCOL-39.md) → [quy tắc và kiểm thử](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/commit/5f26325) → [bản chạy](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/142ca506cde2afcb583c9a62d12eb96a7d9514ef) → [đầu vào và kết quả](results39.json). Đây là thử nghiệm của nhóm, biết trước các bài thử cũ.
+[Chốt phương pháp](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/blob/f306147/PROTOCOL-39.md) → [quy tắc và kiểm thử](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/commit/5f26325) → [bản chạy](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/cb737f4277c752a69dc32d2cbd0beb9e955de597) → [đầu vào và kết quả](results39.json). Đây là thử nghiệm của nhóm, biết trước các bài thử cũ.
 
 ## Thử trong hai phút
 
@@ -11,7 +11,7 @@
 3. Đổi sang 31 giờ và kiểm tra lại căn cứ. Thiếu 3 đêm. Nếu đã rà lại VT-07 thì xác nhận đó vẫn còn. Mở báo cáo để xem người rà và lịch sử. Đổi người trả sang chủ đầu tư trong câu gốc, kiểm tra câu hỏi đổi theo. Cần xác minh lại trước khi tính.
 4. Thử nguồn thực bằng [HSYC Petrolimex, mục 2.2 trang PDF 92](https://files.petrolimex.com.vn/pdfs/33284ee3d5de41f5a42ae9b4e1048ee9/cf0c7f2475744a63a426e2b97739a296/HSYC%20ph%C3%A1t%20h%C3%A0nh.pdf#page=92). Với văn bản trích bằng PyMuPDF, hàm chọn câu tìm thấy nghĩa vụ nhà thầu và hỏi về khả năng giao thẳng. Xe, giá, bãi, giờ và biên lợi nhuận đều giả lập. Không ghép số liệu đó với gói thật. Phải đối chiếu lại nguyên bản, điều kiện chấp thuận bãi và giấy phép trước khi thi công.
 
-Bản cục bộ hỗ trợ câu tiếng Việt theo mẫu, số nguyên, một chặng một đơn vị đ/tấn. Người rà tự đối chiếu tệp gốc và ghi mã bằng chứng, không có xác thực ảnh hoặc chữ ký. Trích sai, ngoại lệ ngôn ngữ hoặc xác nhận tay sai vẫn có thể làm sai kết quả. Thay HSMT làm mất liên kết điều khoản, cần chọn lại. Không dùng dữ liệu cá nhân để trình diễn.
+Bản cục bộ hỗ trợ câu tiếng Việt theo mẫu, số nguyên, một chặng một đơn vị đ/tấn. Ảnh tùy chọn lưu trong trình duyệt, không đi kèm khi xuất. Thêm hoặc xóa ảnh mở lại VT-07. Người rà tự đối chiếu tệp gốc và ghi mã bằng chứng, không có xác thực ảnh hoặc chữ ký. Trích sai, ngoại lệ ngôn ngữ hoặc xác nhận tay sai vẫn có thể làm sai kết quả. Thay HSMT làm mất liên kết điều khoản, cần chọn lại. Không dùng dữ liệu cá nhân để trình diễn.
 
 ## Đơn vị so sánh
 
