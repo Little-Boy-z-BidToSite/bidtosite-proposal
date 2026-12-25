@@ -1,0 +1,200 @@
+[
+  {
+    "calendar": [
+      "M01;10/01/2027;15/01/2027",
+      "M01;16/01/2027;20/01/2027"
+    ],
+    "prices": [
+      "A01;10;120000;1200000",
+      "B02;5;80000;400000"
+    ],
+    "BidToSite": {
+      "schedule": [],
+      "prices": [],
+      "total": "Tổng đã nhập 1.600.000 đ · tính lại 1.600.000 đ"
+    },
+    "PCM": [
+      [
+        "0",
+        0.6681,
+        "COMPLIANT"
+      ],
+      [
+        "1",
+        0.6636,
+        "COMPLIANT"
+      ],
+      [
+        "2",
+        0.6981,
+        "COMPLIANT"
+      ]
+    ],
+    "bidlint": [
+      "REVIEW",
+      "REVIEW",
+      "REVIEW"
+    ],
+    "externalDays": 0,
+    "externalDeltas": [
+      0,
+      0
+    ],
+    "bidlintWithExternalCalculation": [
+      "PASS",
+      "PASS",
+      "PASS"
+    ]
+  },
+  {
+    "calendar": [
+      "M01;10/01/2027;15/01/2027",
+      "M01;16/01/2027;20/01/2027"
+    ],
+    "prices": [
+      "A01;10;120000;1220000",
+      "B02;5;80000;380000"
+    ],
+    "BidToSite": {
+      "schedule": [],
+      "prices": [
+        "Dòng 1 · A01 · tính lại 1.200.000 đ · lệch +20.000 đ",
+        "Dòng 2 · B02 · tính lại 400.000 đ · lệch -20.000 đ"
+      ],
+      "total": "Tổng đã nhập 1.600.000 đ · tính lại 1.600.000 đ"
+    },
+    "PCM": [
+      [
+        "0",
+        0.6681,
+        "COMPLIANT"
+      ],
+      [
+        "1",
+        0.6636,
+        "COMPLIANT"
+      ],
+      [
+        "2",
+        0.6981,
+        "COMPLIANT"
+      ]
+    ],
+    "bidlint": [
+      "REVIEW",
+      "REVIEW",
+      "REVIEW"
+    ],
+    "externalDays": 0,
+    "externalDeltas": [
+      20000,
+      -20000
+    ],
+    "bidlintWithExternalCalculation": [
+      "PASS",
+      "DEVIATION",
+      "DEVIATION"
+    ]
+  },
+  {
+    "calendar": [
+      "M01;10/01/2027;15/01/2027",
+      "M01;15/01/2027;20/01/2027"
+    ],
+    "prices": [
+      "A01;10;120000;1200000",
+      "B02;5;80000;400000"
+    ],
+    "BidToSite": {
+      "schedule": [
+        "M01 trùng XD-03 (Trường THCS Bình Minh) ngày 15/01/2027 · dòng 1 và 1."
+      ],
+      "prices": [],
+      "total": "Tổng đã nhập 1.600.000 đ · tính lại 1.600.000 đ"
+    },
+    "PCM": [
+      [
+        "0",
+        0.6571,
+        "COMPLIANT"
+      ],
+      [
+        "1",
+        0.6636,
+        "COMPLIANT"
+      ],
+      [
+        "2",
+        0.6981,
+        "COMPLIANT"
+      ]
+    ],
+    "bidlint": [
+      "REVIEW",
+      "REVIEW",
+      "REVIEW"
+    ],
+    "externalDays": 1,
+    "externalDeltas": [
+      0,
+      0
+    ],
+    "bidlintWithExternalCalculation": [
+      "DEVIATION",
+      "PASS",
+      "PASS"
+    ]
+  },
+  {
+    "calendar": [
+      "M01;10/01/2027;15/01/2027",
+      "M01;15/01/2027;20/01/2027"
+    ],
+    "prices": [
+      "A01;10;120000;1220000",
+      "B02;5;80000;380000"
+    ],
+    "BidToSite": {
+      "schedule": [
+        "M01 trùng XD-03 (Trường THCS Bình Minh) ngày 15/01/2027 · dòng 1 và 1."
+      ],
+      "prices": [
+        "Dòng 1 · A01 · tính lại 1.200.000 đ · lệch +20.000 đ",
+        "Dòng 2 · B02 · tính lại 400.000 đ · lệch -20.000 đ"
+      ],
+      "total": "Tổng đã nhập 1.600.000 đ · tính lại 1.600.000 đ"
+    },
+    "PCM": [
+      [
+        "0",
+        0.6571,
+        "COMPLIANT"
+      ],
+      [
+        "1",
+        0.6636,
+        "COMPLIANT"
+      ],
+      [
+        "2",
+        0.6981,
+        "COMPLIANT"
+      ]
+    ],
+    "bidlint": [
+      "REVIEW",
+      "REVIEW",
+      "REVIEW"
+    ],
+    "externalDays": 1,
+    "externalDeltas": [
+      20000,
+      -20000
+    ],
+    "bidlintWithExternalCalculation": [
+      "DEVIATION",
+      "DEVIATION",
+      "DEVIATION"
+    ]
+  }
+]

@@ -11,7 +11,7 @@ def checkout(arg, sha):
     subprocess.run(["git", "-C", str(repo), "diff", "--quiet", "HEAD", "--"], check=True)
     return repo
 
-app = checkout(sys.argv[1], "17ce48b300d4905f47b178d7169b618916897eef")
+app = checkout(sys.argv[1], "bbad7c62b980d6b0680ed918e457801e5a5675b8" if len(sys.argv)>5 else "17ce48b300d4905f47b178d7169b618916897eef")
 pcm = checkout(sys.argv[2], "0f7e329e7d858f84f5c1414dac494f7e3deda209")
 lint = checkout(sys.argv[3], "6e1b9592c0020283e356f1ae787ecd83343ba714")
 sys.path[:0] = [str(pcm), str(lint/"src")]
@@ -62,4 +62,49 @@ try:
     pdf="loaded"
 except (ValueError, UnicodeError, pd.errors.ParserError) as exc:
     pdf=type(exc).__name__
-print(json.dumps(dict(PCM_pdf=pdf, runs=results),ensure_ascii=False,indent=2))
+baseline=dict(PCM_pdf=pdf,runs=results)
+if len(sys.argv)==5:
+    print(json.dumps(baseline,ensure_ascii=False,indent=2))
+else:
+    assert baseline == json.loads(Path(__file__).with_name("results32.json").read_text(encoding="utf-8-sig"))
+    from datetime import datetime
+    parse=lambda x:datetime.strptime(x,"%d/%m/%Y").date()
+    output=[]
+    for case in json.loads(Path(sys.argv[5]).read_text(encoding="utf8")):
+        dates=[row.split(";") for row in case["calendar"]]
+        prices=[row.split(";") for row in case["prices"]]
+        assert dates[0][0]==dates[1][0]=="M01"
+        text=["Lịch máy M01 của XL-01 và XD-03 không được trùng ngày.",
+              "Thành tiền A01 bằng khối lượng nhân đơn giá.",
+              "Thành tiền B02 bằng khối lượng nhân đơn giá."]
+        ev=["Lịch máy M01 của XL-01 và XD-03. "+" / ".join(case["calendar"])]
+        ev.extend(f"Thành tiền {k} là {v}, khối lượng {q}, đơn giá {p}." for k,q,p,v in prices)
+        req=pd.DataFrame({"requirement_text":text})
+        prop=pd.DataFrame([dict(section_id=str(i),section_title=str(i),content_summary=t) for i,t in enumerate(ev)])
+        m=run_full_match(req,prop)
+        assert list(m["matched_section_id"])==["0","1","2"]
+        labels=m[["matched_section_id","similarity_score","compliance_status"]].values.tolist()
+        # Structured raw inputs, exact matching keys. No precomputed answers.
+        keys=["M01","A01 amount","B02 amount"]
+        base=[Requirement(str(i),t,k) for i,(t,k) in enumerate(zip(text,keys))]
+        facts=[VendorFact("M01",ev[0])]
+        for code,(_,start,end) in zip(["XL-01","XD-03"],dates):
+            facts.extend([VendorFact(code+" start",start,parse(start).toordinal()),
+                          VendorFact(code+" end",end,parse(end).toordinal())])
+        for k,q,p,v in prices:
+            facts.extend([VendorFact(k+" quantity",q,int(q)),VendorFact(k+" price",p,int(p)),
+                          VendorFact(k+" amount",v,int(v))])
+        raw=check(base,facts)
+        # Controls: an outside calculation supplies the answer in the comparator's native units.
+        overlap=max(0,(min(parse(x[2]) for x in dates)-max(parse(x[1]) for x in dates)).days+1)
+        targets=[0]+[int(q)*int(p) for _,q,p,v in prices]
+        prepared=[Requirement(str(i),t,k,"=",v) for i,(t,k,v) in enumerate(zip(text,keys,targets))]
+        ready=check(prepared,[VendorFact("M01",str(overlap),overlap)]+facts[1:])
+        deltas=[int(v)-int(q)*int(p) for _,q,p,v in prices]
+        assert ready==["DEVIATION" if n else "PASS" for n in [overlap,*deltas]]
+        assert len(case["BidToSite"]["schedule"])==overlap
+        assert len(case["BidToSite"]["prices"])==sum(bool(x) for x in deltas)
+        output.append({**case,"PCM":labels,"bidlint":raw,"externalDays":overlap,
+                       "externalDeltas":deltas,"bidlintWithExternalCalculation":ready})
+    assert len(output)==4
+    print(json.dumps(output,ensure_ascii=False,indent=2))

@@ -6,13 +6,32 @@ import {pathToFileURL} from 'node:url'
 import {execFileSync} from 'node:child_process'
 import assert from 'node:assert/strict'
 const root=path.resolve(process.argv[2])
-assert.equal(execFileSync('git',['-C',root,'rev-parse','HEAD'],{encoding:'utf8'}).trim(),'17ce48b300d4905f47b178d7169b618916897eef')
+assert.equal(execFileSync('git',['-C',root,'rev-parse','HEAD'],{encoding:'utf8'}).trim(),process.argv[5]?'bbad7c62b980d6b0680ed918e457801e5a5675b8':'17ce48b300d4905f47b178d7169b618916897eef')
 const require=createRequire(path.join(root,'package.json'))
 const {createServer}=await import(pathToFileURL(require.resolve('vite')).href)
 const server=await createServer({configFile:false,root,server:{middlewareMode:true,hmr:false,watch:null},optimizeDeps:{noDiscovery:true}})
 try{
  const {seed}=await server.ssrLoadModule('/src/model.ts')
  const {assess,audit}=await server.ssrLoadModule('/src/engine.ts')
+ if(process.argv[5]){
+  const {schedule,priceCheck}=await server.ssrLoadModule('/src/planning.ts')
+  const cases=[]
+  for(const start of [16,15])for(const error of [0,20000]){
+   const [a,b]=seed().bids
+   a.equipment="M01;10/01/2027;15/01/2027"
+   b.equipment="M01;"+start+"/01/2027;20/01/2027"
+   a.quotation="A01;10;120000;"+(1200000+error)+"\nB02;5;80000;"+(400000-error)
+   const x=schedule(a,[a,b]),y=priceCheck(a.quotation)
+   assert.deepEqual([...x.missing,...y.missing],[])
+   assert.equal(x.warnings.length,Number(start===15))
+   if(start===15)assert.match(x.warnings[0],/M01 trùng XD-03 .*15\/01\/2027/)
+   assert.equal(y.warnings.length,error?2:0)
+   if(error){assert.match(y.warnings[0],/A01 .*\+20.000 đ/);assert.match(y.warnings[1],/B02 .*-20.000 đ/)}
+   assert.equal(y.rows.at(-1),'Tổng đã nhập 1.600.000 đ · tính lại 1.600.000 đ')
+   cases.push({calendar:[a.equipment,b.equipment],prices:a.quotation.split('\n'),BidToSite:{schedule:x.warnings,prices:y.warnings,total:y.rows.at(-1)}})
+  }
+  fs.writeFileSync(process.argv[5],JSON.stringify(cases,null,2))
+ }
  const rows=[],factorial=[]
  for(const mask of [0,1,2,4,8,3,5,6,7,9,10,11,12,13,14,15]){
   const changes=[7,8,9,10].filter((_,i)=>mask & (1<<i))
