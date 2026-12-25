@@ -30,7 +30,7 @@ PCM ghép đúng mục ở 24/24 câu. Hai cột BidToSite đo số mục ứng 
 
 ## 3. Cách đếm khác biệt so với PCM
 
-**Mốc lịch sử.** Đối chiếu [bảng 12 việc ban đầu](COMPARISON.md) và [bảng hiện hành sau khi gộp](MERGED.md).
+**Mốc lịch sử.** Đối chiếu [bảng 12 việc ban đầu](COMPARISON.md) và [bảng hiện hành sau khi gộp và bác hai việc](ROBUSTNESS.md).
 
 Giữ nguyên [tám tác vụ ban đầu](TESTS.md) và nêu rõ hai tác vụ bổ sung cho cả hai bên. Không tính riêng từng ca, số phiên bản hay ngưỡng tiền thành tính năng mới.
 

@@ -5,13 +5,13 @@
 ## Bộ tài liệu song ngữ
 
 - [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 14 trang. Tiếng Việt ở trang 1–7, tiếng Anh ở trang 8–14.
-- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 22 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
+- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 23 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
 - [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 66 giây, có phụ đề song ngữ và không có âm thanh. Video bổ trợ là tùy chọn.
 - [Bảng rà soát 17 tiêu chí](REVIEW.md) ghi rõ trang, slide và giới hạn của từng bằng chứng. [Phép thử PCM và 18 hạng mục mới](TESTS.md) dùng [ứng dụng BidToSite](https://github.com/Little-Boy-z-BidToSite/bidtosite-app).
 
-**Mục 3.2** ở trang 3 và 10, slide 6–8. [Bảng sau khi gộp](MERGED.md) giữ 12 việc cũ, thêm đối chiếu lịch máy và rà phép nhân từng dòng giá, rồi gộp tên công trình với phiên bản tiêu chuẩn. Năm trong 13 việc tạo đầu ra khác cả PCM và bidlint ở cấu hình đã chạy (38,46%). Không tính thêm một việc còn 4/13 (30,77%). Xem [quy tắc đã chốt](PROTOCOL-34.md), [bốn ca và kết quả](results34.json) cùng [đối chiếu ban đầu và sáu sản phẩm liên quan](COMPARISON.md).
+**Mục 3.2** ở trang 3 và 10, slide 6–9. [Bảng 15 việc sau gộp](ROBUSTNESS.md) ghi nhận bảy việc cho đầu ra khác cả PCM và bidlint trong cấu hình đã thử. Bác thêm hai việc, giữ mẫu số 15 thì còn 5/15 (33,33%). Xem [cách thử trước khi triển khai](PROTOCOL-36.md), [bốn tổ hợp đầu vào và 21 cặp bị bác](results36.json), [mốc đối chiếu lịch máy và giá](MERGED.md) cùng [đối chiếu ban đầu và sáu giải pháp liên quan](COMPARISON.md). Tỷ lệ do nhóm tính, chưa được BTC xác nhận.
 
-[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. Xem [phiên bản ứng dụng đã kiểm tra](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/bbad7c6). Chưa sử dụng hồ sơ dự thầu của khách hàng.
+[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. Xem [phiên bản ứng dụng đã kiểm tra](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/a5a60a2). Chưa sử dụng hồ sơ dự thầu của khách hàng.
 
 Số trang và số slide do đội lựa chọn cho bản song ngữ. Kiểm tra lại định dạng và dung lượng từng trường trên cổng khi nộp.
 
@@ -25,12 +25,12 @@ In a synthetic An Phú Bridge bid, the contractor passes all six identified elig
 
 | Nhóm | Điểm tối đa | Trang VI / EN | Slide | Bằng chứng chính |
 |---|---:|---|---|---|
-| Phù hợp | 20 | 1, 3–4 / 8, 10–11 | 2–5, 9–10, 19, 22 | Vai trò người dùng, vụ Khánh Hòa, điều kiện công khai và lỗi PDF |
-| Giá trị và tiềm năng | 15 | 1–2, 5–6 / 8–9, 12–13 | 3–5, 16–18, 20 | Quy mô, giờ công, chi phí và điều kiện dừng |
-| Đổi mới sáng tạo | 15 | 2–4 / 9–11 | 6–10, 16–18 | Đối chứng PCM và bidlint, cách đếm khác biệt và kế hoạch tiếp cận |
-| Phương pháp AI | 25 | 4–7 / 11–14 | 9–15, 20–21 | Xếp hạng, phiên bản bị hủy, cách xử lý khi thiếu đáp án |
-| Thiết kế và kiến trúc | 15 | 1, 5, 7 / 8, 12, 14 | 3–5, 14–15, 21 | Luồng dữ liệu, kiểm tra dẫn chứng và đầu ra MVP |
-| Khả thi và rủi ro | 10 | 4–7 / 11–14 | 14–15, 19–22 | Quyền sử dụng, tệp gốc, lỗi trích dẫn và mất kết nối |
+| Phù hợp | 20 | 1, 3–4 / 8, 10–11 | 2–5, 10–11, 20, 23 | Vai trò người dùng, vụ Khánh Hòa, điều kiện công khai và lỗi PDF |
+| Giá trị và tiềm năng | 15 | 1–2, 5–6 / 8–9, 12–13 | 3–5, 17–19, 21 | Quy mô, giờ công, chi phí và điều kiện dừng |
+| Đổi mới sáng tạo | 15 | 2–4 / 9–11 | 6–11, 17–19 | Đối chứng PCM và bidlint, 21 cách bỏ hai việc và kế hoạch tiếp cận |
+| Phương pháp AI | 25 | 4–7 / 11–14 | 10–16, 21–22 | Xếp hạng, phiên bản bị hủy, cách xử lý khi thiếu đáp án |
+| Thiết kế và kiến trúc | 15 | 1, 5, 7 / 8, 12, 14 | 3–5, 15–16, 22 | Luồng dữ liệu, kiểm tra dẫn chứng và đầu ra MVP |
+| Khả thi và rủi ro | 10 | 4–7 / 11–14 | 15–16, 20–23 | Quyền sử dụng, tệp gốc, lỗi trích dẫn và mất kết nối |
 
 ## Kịch bản thuyết trình trực tiếp trong 100 giây
 

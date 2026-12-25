@@ -1,6 +1,6 @@
 # Mốc đối chứng ban đầu • 12 việc
 
-Xem [bản hiện hành sau khi gộp hai cảnh báo](MERGED.md) để tính cả lịch máy và bảng giá. Phần dưới dùng ứng dụng 17ce48b.
+Xem [bản hiện hành sau khi gộp và bác hai việc](ROBUSTNESS.md). Phần dưới dùng ứng dụng 17ce48b.
 
 **Bốn trong mười việc của BidToSite tạo đầu ra khác cả hai bộ đối chứng trong lần thử này.** So riêng với PCM có thêm hai khác biệt về nhập tệp và duyệt lại. Dùng mẫu số mở rộng gồm cả hai việc riêng của PCM, kết quả lần lượt là **4/12 với bidlint (33,3%)** và **6/12 với PCM (50%)**. Không cộng điểm của hai công cụ. Đây là tỷ lệ tác vụ trong phạm vi thử, không phải tỷ lệ chính xác, tỷ lệ thắng thầu hay tỷ lệ khác biệt với mọi sản phẩm.
 

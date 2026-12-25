@@ -1,4 +1,6 @@
-# Mục 3.2 • Gộp hai cảnh báo còn 5/13 việc khác cả hai đối chứng
+# Mốc 13 việc sau khi gộp • Ứng dụng bbad7c6
+
+[Bản mới nhất](ROBUSTNESS.md) bổ sung bảo lãnh và quỹ giờ rồi thử bác thêm hai việc. Các kết quả dưới đây áp dụng cho bản trước.
 
 **Tính ngay theo phương án gộp.** Kỹ sư coi sai tên công trình và sai phiên bản tiêu chuẩn là một việc rà tính nhất quán. Khi đó có 5 việc cho đầu ra khác cả hai bộ so sánh trong 13 việc đã xét, tương đương **38,46%**. Nếu không tính thêm một việc trong tử số, tỷ lệ còn **4/13 = 30,77%**. Đây là phần giao giữa hai tập khác biệt, không cộng số điểm giữa các công cụ.
 

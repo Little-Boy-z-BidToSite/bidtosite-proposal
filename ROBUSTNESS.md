@@ -45,7 +45,7 @@ Thư có hiệu lực 08/01–07/04/2027. Dời hạn từ 08/01 sang 10/01 làm
 | XD-03 | 4 | 7 |
 | GT-02 | 4 | 6 |
 
-Với 6 giờ, chọn XL-01. Với 8 giờ, chọn XD-03 và GT-02 được 13 điểm, trong khi chọn riêng gói có điểm cao nhất chỉ được 9. [Thuật toán quy hoạch động](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/blob/a5a60a26d0045d64909a393471ba6193e37a705b/src/preparation.ts) chỉ chọn mỗi gói một lần. Khi hòa điểm, ưu tiên nhiều gói hơn rồi ít giờ hơn. [Kiểm thử](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/blob/a5a60a26d0045d64909a393471ba6193e37a705b/tests/preparation.test.ts) so với vét cạn 64 tập con của sáu gói trong từng trường hợp của 144 tình huống nhỏ, khớp điểm, số gói và giờ.
+Với 6 giờ, chọn XL-01. Với 8 giờ, chọn XD-03 và GT-02 được 13 điểm, trong khi chọn riêng gói có điểm cao nhất chỉ được 9. [Thuật toán quy hoạch động](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/blob/a5a60a26d0045d64909a393471ba6193e37a705b/src/preparation.ts) chỉ chọn mỗi gói một lần. Khi hòa điểm, ưu tiên nhiều gói hơn rồi ít giờ hơn. [Kiểm thử](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/blob/a5a60a26d0045d64909a393471ba6193e37a705b/tests/preparation.test.ts) so với vét cạn 64 tập con của sáu gói cho từng tình huống trong 144 tình huống nhỏ, khớp điểm, số gói và giờ.
 
 Quỹ 1–500 giờ nguyên và trọng số 1–100 do đội đặt. Chỉ chọn trong các gói có ước lượng hợp lệ, cùng kho, không đánh dấu No-Go. Đây là một đợt độc lập. Không tự xếp lịch theo từng hạn, giữ chỗ cho gói Go, dự báo tỷ lệ thắng hoặc thay đổi quyết định của đội.
 
