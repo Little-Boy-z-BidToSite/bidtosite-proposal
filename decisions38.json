@@ -1,0 +1,262 @@
+{
+  "summary": {
+    "original": {
+      "partial": 16
+    },
+    "normalized": {
+      "partial": 16
+    }
+  },
+  "trials": [
+    {
+      "task": 7,
+      "q": "Số hợp đồng tương tự: tối thiểu 2 hợp đồng. Giá trị mỗi hợp đồng tương tự từ 60 tỷ đồng.",
+      "passage": "Giá trị mỗi hợp đồng tương tự: 85, 62, 40 tỷ đồng.",
+      "app": 2,
+      "rule": 2,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 7,
+      "q": "Số hợp đồng tương tự: tối thiểu 2 hợp đồng. Giá trị mỗi hợp đồng tương tự từ 60 tỷ đồng.",
+      "passage": "Giá trị mỗi hợp đồng tương tự: 85, 59, 40 tỷ đồng.",
+      "app": 1,
+      "rule": 1,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 8,
+      "q": "Tên dự án: Xây dựng cầu An Phú",
+      "passage": "Tên dự án: Xây dựng cầu An Phú",
+      "app": false,
+      "rule": false,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 8,
+      "q": "Tên dự án: Xây dựng cầu An Phú",
+      "passage": "Tên dự án: Xây dựng cầu Bình An",
+      "app": true,
+      "rule": true,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 8,
+      "q": "Đối chiếu phiên bản TCVN 2737 trong danh mục hiện hành.",
+      "passage": "Áp dụng TCVN 2737:2023 cho kết cấu tạm.",
+      "app": false,
+      "rule": false,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 8,
+      "q": "Đối chiếu phiên bản TCVN 2737 trong danh mục hiện hành.",
+      "passage": "Áp dụng TCVN 2737:1995 cho kết cấu tạm.",
+      "app": true,
+      "rule": true,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 10,
+      "q": "Lắp đặt khe co giãn",
+      "passage": "Lắp đặt khe co giãn. Định vị, kiểm tra cao độ và siết bu lông neo.",
+      "app": true,
+      "rule": true,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 10,
+      "q": "Lắp đặt khe co giãn",
+      "passage": "Phương án đã hủy: Lắp đặt khe co giãn. Định vị, kiểm tra cao độ và siết bu lông neo.",
+      "app": false,
+      "rule": false,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 13,
+      "q": "Tìm ngày trùng lịch máy M01 giữa hai gói.",
+      "passage": "Lịch máy M01 giữa hai gói M01;10/01/2027;15/01/2027 và M01;16/01/2027;20/01/2027",
+      "app": false,
+      "rule": false,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 13,
+      "q": "Tìm ngày trùng lịch máy M01 giữa hai gói.",
+      "passage": "Lịch máy M01 giữa hai gói M01;10/01/2027;15/01/2027 và M01;15/01/2027;20/01/2027",
+      "app": true,
+      "rule": true,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 14,
+      "q": "Kiểm tra giá từng dòng theo khối lượng và đơn giá.",
+      "passage": "Bảng giá theo khối lượng và đơn giá A01;10;120000;1200000 B02;5;80000;400000",
+      "app": 0,
+      "rule": 0,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 14,
+      "q": "Kiểm tra giá từng dòng theo khối lượng và đơn giá.",
+      "passage": "Bảng giá theo khối lượng và đơn giá A01;10;120000;1220000 B02;5;80000;380000",
+      "app": 2,
+      "rule": 2,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 15,
+      "q": "Kiểm tra số ngày thiếu của bảo lãnh từ hạn nộp.",
+      "passage": "Bảo lãnh 2027-01-08 đến 2027-04-07. Hạn nộp 2027-01-08. Yêu cầu 90 ngày.",
+      "app": 0,
+      "rule": 0,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 15,
+      "q": "Kiểm tra số ngày thiếu của bảo lãnh từ hạn nộp.",
+      "passage": "Bảo lãnh 2027-01-08 đến 2027-04-07. Hạn nộp 2027-01-10. Yêu cầu 90 ngày.",
+      "app": 2,
+      "rule": 2,
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 16,
+      "q": "Chọn nhóm gói có tổng điểm cao nhất trong quỹ giờ.",
+      "passage": "Quỹ giờ 6. Danh sách gói XL-01 6 giờ 9 điểm, XD-03 4 giờ 7 điểm, GT-02 4 giờ 6 điểm",
+      "app": [
+        "XL-01"
+      ],
+      "rule": [
+        "XL-01"
+      ],
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    },
+    {
+      "task": 16,
+      "q": "Chọn nhóm gói có tổng điểm cao nhất trong quỹ giờ.",
+      "passage": "Quỹ giờ 8. Danh sách gói XL-01 6 giờ 9 điểm, XD-03 4 giờ 7 điểm, GT-02 4 giờ 6 điểm",
+      "app": [
+        "GT-02",
+        "XD-03"
+      ],
+      "rule": [
+        "GT-02",
+        "XD-03"
+      ],
+      "original": {
+        "status": "partial",
+        "quoted": true
+      },
+      "normalized": {
+        "status": "partial",
+        "quoted": true
+      }
+    }
+  ]
+}
