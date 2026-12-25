@@ -6,7 +6,7 @@
 
 - [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 14 trang. Tiếng Việt ở trang 1–7, tiếng Anh ở trang 8–14.
 - [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 20 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
-- [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 66 giây, có phụ đề song ngữ và không có âm thanh. Video tùy chọn giữ bản trước, chưa có phần khảo sát mới.
+- [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 100 giây, Full HD, không lời, có phụ đề Việt–Anh hiển thị sẵn. Cảnh khảo sát bắt đầu ở 00:34. [Phụ đề rời](BidToSite-Demo-VI-EN.srt) dành cho biên tập, không cần tải thêm khi xem.
 - [Bảng rà soát 17 tiêu chí](REVIEW.md) ghi rõ trang, slide và giới hạn của từng bằng chứng. [Phép thử PCM và 18 hạng mục mới](TESTS.md) dùng [ứng dụng BidToSite](https://github.com/Little-Boy-z-BidToSite/bidtosite-app).
 
 **Mục 3.2** ở trang 7 và 14, slide 15–16. [Cách đếm và giới hạn](REALITY.md) cho thấy 10/21 việc cho kết quả khác cả PCM và bidlint sau khi gộp cảnh báo tên và phiên bản. Gộp thêm lịch máy với bảo lãnh rồi bác bất kỳ hai việc còn **7/20 (35%)**. Gộp luôn số đêm trước khi bác hai thì còn 6/19 (31,58%). Xem [quy tắc đã chốt](PROTOCOL-39.md) và [16 ca cùng các cặp bị bác](results39.json). Phạm vi là hai bộ xử lý đã thử. BTC chưa xác nhận cách chia việc.
@@ -40,17 +40,19 @@ In a synthetic An Phú Bridge bid, the contractor passes all six identified elig
 | Giá thử, kênh tiếp cận | 4 / 10 | 14–15 |
 | Kế hoạch thử nghiệm và nghiệm thu | 5 / 11 | 16–17 |
 
-## Kịch bản thuyết trình trực tiếp trong 100 giây
+## Video và kịch bản trình bày trong 100 giây
 
-Kịch bản này dành cho người thao tác ứng dụng khi trình bày. Video đính kèm có thời lượng riêng là 66 giây.
+[Video song ngữ](BidToSite-Demo-VI-EN.mp4) dùng dữ liệu giả lập của gói cầu An Phú trên [ứng dụng đã kiểm tra](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/cb737f4277c752a69dc32d2cbd0beb9e955de597). Xem thêm [cách dựng và kiểm tra](demo/README.md). Tình huống tương ứng trang 2 và 9 của proposal, slide 5–6. Mỗi đoạn là các trạng thái giao diện đã ghi lại và dựng rút gọn. Thời lượng không dùng để đo tốc độ xử lý.
 
-| Mốc | Thao tác và lời dẫn |
+| Thời gian | Thao tác và điểm cần quan sát |
 |---|---|
-| 0–20 giây | Mở gói cầu An Phú. “Nếu cả sáu tiêu chí đều đạt, anh chị có sẵn sàng nộp không?” |
-| 20–40 giây | Mở Sàng lọc năng lực, bấm HSMT trang 2. Chỉ ra doanh thu bình quân 150 tỷ và hai hợp đồng đạt ngưỡng. |
-| 40–65 giây | Mở Rà soát BPTC. Bấm trang 2 và trang 1 của HSMT. Chỉ ra cầu Bình An ở Đồng Nai còn sót trong hồ sơ cầu An Phú. |
-| 65–85 giây | Mở hạng mục khe co giãn. Phân biệt chưa tìm thấy bằng chứng với kết luận hồ sơ thiếu. Giải thích vai trò của tên gọi khác và mô hình cục bộ. |
-| 85–100 giây | Lưu ghi chú, xuất báo cáo. Kết bằng câu hỏi đo lường “Mỗi giờ kỹ sư có thể kiểm tra thêm bao nhiêu gói mà không bỏ sót lỗi nghiêm trọng?” |
+| 00:00–00:16 | Mở ba tài liệu, kiểm tra doanh thu và hai hợp đồng. Sáu tiêu chí đạt vẫn chưa đủ để nộp. |
+| 00:16–00:34 | Mở biện pháp thi công trang 2. Tên cầu Bình An và địa điểm cũ còn sót. Ghi chú sửa. Kiểm tra bản vẽ nếu thiếu căn cứ cho khe co giãn. |
+| 00:34–00:46 | Mở Khảo sát, nạp ví dụ VT-07. Xác định bên trả phí. Ghi xe không qua cổng, điểm sang tải và mã biên bản. Ảnh là tùy chọn. |
+| 00:46–01:05 | Đối chiếu đúng chặng. 800 tấn × 75.000 đ/tấn = 60 triệu. Với giá dự thầu 5 tỷ và chi phí nền 4,75 tỷ, biên lãi từ 5% còn 3,8%. TC-03 cần 10 đêm, có 8. Xác nhận đã rà hai dòng. |
+| 01:05–01:23 | Chuyển sang BG-02. Khi chưa kiểm tra, VT-07 chờ xác minh. Sau khi xác nhận phí đã nằm trong báo giá, phí cộng thêm về 0. Giữ nguyên chi phí nền trong phép thử. Xác nhận TC-03 giữ nguyên. |
+| 01:23–01:29 | Xác nhận lại VT-07 rồi tăng từ 30 lên 31 giờ, mỗi đêm 3 giờ. Lúc này cần 11 đêm, thiếu 3 và chỉ TC-03 mở lại. Đây là ca thử bổ sung sau ví dụ chính. |
+| 01:29–01:40 | Xem trích đoạn báo cáo. Người phụ trách quyết định sửa và nộp. Ảnh lưu tại máy không đi kèm báo cáo. |
 
 ## Câu hỏi cần sẵn sàng trả lời
 
