@@ -1,0 +1,361 @@
+{
+  "PCM_pdf": "UnicodeDecodeError",
+  "runs": [
+    {
+      "change": 0,
+      "BidToSite": [
+        2,
+        null,
+        null,
+        3
+      ],
+      "counts07": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "PCM": [
+        [
+          "7",
+          0.8081,
+          "COMPLIANT"
+        ],
+        [
+          "8",
+          1.0,
+          "COMPLIANT"
+        ],
+        [
+          "9",
+          0.4201,
+          "COMPLIANT"
+        ],
+        [
+          "10",
+          0.4913,
+          "COMPLIANT"
+        ]
+      ],
+      "PCM_gap_columns": [
+        "req_id",
+        "volume",
+        "section",
+        "requirement_type",
+        "requirement_text",
+        "compliance_status",
+        "matched_section_title",
+        "similarity_score"
+      ],
+      "bidlint": [
+        "PASS",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "orders07": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "DEVIATION",
+        "DEVIATION"
+      ],
+      "each07": [
+        "PASS",
+        "PASS",
+        "DEVIATION"
+      ],
+      "suppliedCount07": "PASS",
+      "explicitYear09": "PASS"
+    },
+    {
+      "change": 7,
+      "BidToSite": [
+        1,
+        null,
+        null,
+        3
+      ],
+      "counts07": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "PCM": [
+        [
+          "7",
+          0.8081,
+          "COMPLIANT"
+        ],
+        [
+          "8",
+          1.0,
+          "COMPLIANT"
+        ],
+        [
+          "9",
+          0.4201,
+          "COMPLIANT"
+        ],
+        [
+          "10",
+          0.4913,
+          "COMPLIANT"
+        ]
+      ],
+      "PCM_gap_columns": [
+        "req_id",
+        "volume",
+        "section",
+        "requirement_type",
+        "requirement_text",
+        "compliance_status",
+        "matched_section_title",
+        "similarity_score"
+      ],
+      "bidlint": [
+        "PASS",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "orders07": [
+        "PASS",
+        "PASS",
+        "DEVIATION",
+        "DEVIATION",
+        "DEVIATION",
+        "DEVIATION"
+      ],
+      "each07": [
+        "PASS",
+        "DEVIATION",
+        "DEVIATION"
+      ],
+      "suppliedCount07": "DEVIATION",
+      "explicitYear09": "PASS"
+    },
+    {
+      "change": 8,
+      "BidToSite": [
+        2,
+        [
+          2,
+          1
+        ],
+        null,
+        3
+      ],
+      "counts07": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "PCM": [
+        [
+          "7",
+          0.8081,
+          "COMPLIANT"
+        ],
+        [
+          "8",
+          0.9199,
+          "COMPLIANT"
+        ],
+        [
+          "9",
+          0.4201,
+          "COMPLIANT"
+        ],
+        [
+          "10",
+          0.4913,
+          "COMPLIANT"
+        ]
+      ],
+      "PCM_gap_columns": [
+        "req_id",
+        "volume",
+        "section",
+        "requirement_type",
+        "requirement_text",
+        "compliance_status",
+        "matched_section_title",
+        "similarity_score"
+      ],
+      "bidlint": [
+        "PASS",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "orders07": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "DEVIATION",
+        "DEVIATION"
+      ],
+      "each07": [
+        "PASS",
+        "PASS",
+        "DEVIATION"
+      ],
+      "suppliedCount07": "PASS",
+      "explicitYear09": "PASS"
+    },
+    {
+      "change": 9,
+      "BidToSite": [
+        2,
+        null,
+        [
+          4,
+          "TCVN 2737:2023"
+        ],
+        3
+      ],
+      "counts07": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "PCM": [
+        [
+          "7",
+          0.8081,
+          "COMPLIANT"
+        ],
+        [
+          "8",
+          1.0,
+          "COMPLIANT"
+        ],
+        [
+          "9",
+          0.4201,
+          "COMPLIANT"
+        ],
+        [
+          "10",
+          0.4913,
+          "COMPLIANT"
+        ]
+      ],
+      "PCM_gap_columns": [
+        "req_id",
+        "volume",
+        "section",
+        "requirement_type",
+        "requirement_text",
+        "compliance_status",
+        "matched_section_title",
+        "similarity_score"
+      ],
+      "bidlint": [
+        "PASS",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "orders07": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "DEVIATION",
+        "DEVIATION"
+      ],
+      "each07": [
+        "PASS",
+        "PASS",
+        "DEVIATION"
+      ],
+      "suppliedCount07": "PASS",
+      "explicitYear09": "DEVIATION"
+    },
+    {
+      "change": 10,
+      "BidToSite": [
+        2,
+        null,
+        null,
+        null
+      ],
+      "counts07": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "PCM": [
+        [
+          "7",
+          0.8081,
+          "COMPLIANT"
+        ],
+        [
+          "8",
+          1.0,
+          "COMPLIANT"
+        ],
+        [
+          "9",
+          0.4201,
+          "COMPLIANT"
+        ],
+        [
+          "10",
+          0.4372,
+          "COMPLIANT"
+        ]
+      ],
+      "PCM_gap_columns": [
+        "req_id",
+        "volume",
+        "section",
+        "requirement_type",
+        "requirement_text",
+        "compliance_status",
+        "matched_section_title",
+        "similarity_score"
+      ],
+      "bidlint": [
+        "PASS",
+        "REVIEW",
+        "REVIEW",
+        "REVIEW"
+      ],
+      "orders07": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "DEVIATION",
+        "DEVIATION"
+      ],
+      "each07": [
+        "PASS",
+        "PASS",
+        "DEVIATION"
+      ],
+      "suppliedCount07": "PASS",
+      "explicitYear09": "PASS"
+    }
+  ]
+}
