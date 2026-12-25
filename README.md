@@ -1,6 +1,6 @@
 # BidToSite cho VNPT AI Hackathon 2026
 
-**Track 1 – The Dreamer, đề bài 06 của G-AsiaPacific.** [Thể lệ và các mốc chính thức](https://vnptai.io/sovereign-intelligence-now) ghi hạn vòng 1 ngày 26/12/2026. Đối chiếu giờ khóa và các trường nhập thực tế trong [cổng thi](https://hackathon.vnptai.io/) trước khi nộp. Kho riêng tư này không tự nộp bài.
+**Track 1 – The Dreamer, đề bài 06 của G-AsiaPacific.** [Thể lệ và các mốc chính thức](https://vnptai.io/sovereign-intelligence-now) ghi hạn vòng 1 ngày 26/12/2026. Đối chiếu giờ khóa và các trường nhập thực tế trong [cổng thi](https://hackathon.vnptai.io/) trước khi nộp. Đẩy tệp lên GitHub không đồng nghĩa với việc đã nộp bài.
 
 ## Bộ tài liệu song ngữ
 
@@ -50,5 +50,6 @@ BidToSite helps construction bid teams screen more opportunities with the same e
 
 ## Trước khi gửi
 
-Kiểm tra tài khoản đội, tên đội đăng ký, thành viên, ngôn ngữ và yêu cầu định dạng của cổng. Tải tài liệu trực tiếp lên cổng theo trường tương ứng, tránh gửi đường dẫn repo riêng tư cho người không có quyền đọc. Đối chiếu kỹ các giả định với nhóm. Lưu biên nhận sau khi gửi. Video và slide sử dụng ảnh giao diện, dữ liệu giả lập cùng minh họa cầu do ImageGen tạo cho dự án. [Bảng giấy phép phần mềm](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/blob/main/public/THIRD_PARTY.txt).
+Kiểm tra tài khoản đội, tên đội đăng ký, thành viên, ngôn ngữ và yêu cầu định dạng của cổng. Tải tài liệu trực tiếp lên cổng theo trường tương ứng, kiểm tra quyền xem nếu sử dụng đường dẫn chia sẻ. Đối chiếu kỹ các giả định với nhóm. Lưu biên nhận sau khi gửi. Video và slide sử dụng ảnh giao diện, dữ liệu giả lập cùng minh họa cầu do ImageGen tạo cho dự án. [Bảng giấy phép phần mềm](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/blob/main/public/THIRD_PARTY.txt).
+
 
