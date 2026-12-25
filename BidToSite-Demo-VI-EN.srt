@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:05,000
+Xe không qua được cổng. Nhà thầu có thể mất 60 triệu đồng lợi nhuận?
+The truck cannot enter. Could that cost the contractor VND 60 million in profit?
+
+2
+00:00:05,000 --> 00:00:10,000
+Kỹ sư mở hồ sơ mời thầu, bảng tiên lượng và biện pháp thi công ngay trên máy.
+The engineer opens the tender, bill of quantities and method statement locally.
+
+3
+00:00:10,000 --> 00:00:16,000
+Doanh thu bình quân đạt 150 tỷ đồng. Hai hợp đồng đều đạt ngưỡng 60 tỷ đồng.
+Average turnover is VND 150 billion. Two contracts meet the VND 60 billion threshold.
+
+4
+00:00:16,000 --> 00:00:22,000
+Cả sáu tiêu chí đều đạt. Vậy vì sao hồ sơ cầu An Phú lại ghi cầu Bình An?
+All six checks pass. Why does the An Phú submission name Bình An Bridge?
+
+5
+00:00:22,000 --> 00:00:28,000
+Trang 2 còn tên cầu và địa điểm cũ. Kỹ sư ghi chú để nhóm sửa bản gốc.
+Page 2 still lists the old bridge and location. The engineer requests a correction.
+
+6
+00:00:28,000 --> 00:00:34,000
+Chưa tìm thấy cách lắp trong văn bản. Kỹ sư cần xem thêm bản vẽ và phụ lục.
+The text search found no installation method. The engineer must check drawings and annexes.
+
+7
+00:00:34,000 --> 00:00:40,000
+Theo điều khoản mẫu, nhà thầu chịu phí trung chuyển. Xe có vào thẳng được không?
+The sample clause assigns transfer costs to the contractor. Can the truck drive straight in?
+
+8
+00:00:40,000 --> 00:00:46,000
+Xe 15 tấn không qua được cổng. Kỹ sư ghi điểm sang tải tại bãi B và mã biên bản.
+The 15-tonne truck cannot enter. The engineer records yard B and the site record ID.
+
+9
+00:00:46,000 --> 00:00:52,000
+Báo giá chưa gồm phí sang tải. Đơn giá bổ sung là 75.000 đồng mỗi tấn.
+The quote excludes transfer. Moving 800 tonnes costs an extra VND 75,000 per tonne.
+
+10
+00:00:52,000 --> 00:00:59,000
+Phí 60 triệu đồng làm lợi nhuận dự kiến giảm từ 250 xuống 190 triệu đồng.
+The VND 60 million charge cuts projected profit from VND 250 million to VND 190 million.
+
+11
+00:00:59,000 --> 00:01:05,000
+30 giờ thi công, mỗi đêm làm được 3 giờ. Cần 10 đêm nhưng chỉ có 8.
+At three hours per night, 30 hours of work need ten nights. Only eight are available.
+
+12
+00:01:05,000 --> 00:01:11,000
+Báo giá thay đổi. Ứng dụng ẩn phí và biên lãi cho đến khi kỹ sư xác minh lại.
+The quote changes. The app withholds the charge and margin until the engineer checks again.
+
+13
+00:01:11,000 --> 00:01:17,000
+Bản mới đã gồm phí cho cùng chặng. Kỹ sư đối chiếu phiên bản và đơn vị tính.
+The new quote includes transfer on the same leg. The engineer verifies the version and unit.
+
+14
+00:01:17,000 --> 00:01:23,000
+Giữ nguyên chi phí nền, không cộng phí lần hai. Kết quả thiếu 2 đêm vẫn được giữ.
+With base cost held fixed, the fee is counted only once. The two-night shortfall still stands.
+
+15
+00:01:23,000 --> 00:01:29,000
+Tăng lên 31 giờ thì cần 11 đêm, thiếu 3 đêm. Chỉ TC-03 cần duyệt lại.
+At 31 hours, the crew needs eleven nights, three more than available. Only TC-03 reopens.
+
+16
+00:01:29,000 --> 00:01:35,000
+Báo cáo ghi căn cứ, chi phí và số đêm thiếu. Ảnh khảo sát ở lại trên máy.
+The report lists evidence, charges and missing nights. Site photos stay on the device.
+
+17
+00:01:35,000 --> 00:01:40,000
+Kỹ sư kiểm tra lại bản gốc, điều chỉnh tiến độ và quyết định khi nào có thể nộp.
+The engineer checks the original files, revises the schedule and decides when to submit.
