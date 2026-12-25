@@ -1,37 +1,30 @@
 # BidToSite • Đối chiếu 17 tiêu chí vòng 1
 
-[Proposal song ngữ](BidToSite-Proposal-VI-EN.docx) và [slide](BidToSite-Pitch-VI-EN.pptx) tại [635fdc6](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/tree/635fdc6). Trang ghi theo thứ tự tiếng Việt / tiếng Anh. Đối chiếu [thang điểm Track 1 của VNPT AI](https://vnptai.io/sovereign-intelligence-now) ngày 25/12/2026.
+[Proposal](BidToSite-Proposal-VI-EN.docx) và [slide](BidToSite-Pitch-VI-EN.pptx) tại [4ba2e03](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/tree/4ba2e03). Đối chiếu [thang điểm Track 1](https://vnptai.io/sovereign-intelligence-now) ngày 25/12/2026. Trang tiếng Anh tương ứng bằng trang tiếng Việt cộng sáu. Các số slide bao gồm ghi chú và nguồn.
 
-| Tiêu chí | Điểm tối đa | Trang VI / EN | Slide | Bằng chứng trong hồ sơ | Phạm vi và giới hạn |
-|---|---:|---|---|---|---|
-| 1.1 Bám sát đề 06 | 5 | 1 / 8 | 2–5, 21 | Đo số gói trên mỗi giờ kỹ sư, lỗi sau duyệt, tỷ lệ qua kỹ thuật và tỷ lệ trúng theo nhóm gói. | Đã phân biệt tác động trực tiếp với ảnh hưởng của giá và cạnh tranh. |
-| 1.2 Đối tượng | 5 | 1–2 / 8–9 | 2–3, 18 | Tách trưởng phòng và kỹ sư cầu đường. Lời kể của giám đốc Việt Hoàng minh họa cách doanh nghiệp tìm gói. | Chưa xác minh người phê duyệt chi và tần suất xử lý thực tế. |
-| 1.3 Xác thực vấn đề | 10 | 1, 3–4 / 8, 10–11 | 2, 10–11, 20, 23 | Đối chiếu Loopio, vụ việc trong nước, bốn ngưỡng doanh thu và lỗi nhập hai PDF gốc. | Dữ liệu thứ cấp chưa cho biết tần suất mắc lỗi hoặc thiệt hại bình quân ở doanh nghiệp Việt Nam. |
-| 2.1 Giá trị | 5 | 1, 3–4 / 8, 10–11 | 3–5, 10–11, 20, 23 | Hạ hợp đồng qua ngưỡng 60 tỷ làm đổi hướng xử lý. Có thể mở lại trang để kiểm tra tên công trình và số liệu. | Chưa đo công sức nhập liệu, sửa bản gốc và nạp lại. |
-| 2.2 Thị trường | 5 | 2 / 9 | 17–19 | Từ 2.024 doanh nghiệp đường bộ, ước tính 101–405 đội theo giả định 5–20%. Có dịch vụ liên quan công bố khách trả phí và giá tham khảo. | Thiếu số doanh nghiệp hoạt động và đủ tần suất dự thầu. Tỷ lệ phù hợp chưa được khảo sát. |
-| 2.3 Tác động | 5 | 1–2, 5–6 / 8–9, 12–13 | 17, 19, 21 | Tính phí theo 20 hồ sơ. Ở 200.000 đồng/giờ cần bớt 22,5 phút mỗi gói. Ở 80.000 đồng/giờ, 15 giờ vẫn thiếu 300.000 đồng. | Một tin tuyển dụng minh họa chi phí lương. Chưa có thời gian trước và sau triển khai. |
-| 3.1 Đối thủ | 5 | 3–4 / 10–11 | 6–11 | So trực tiếp PCM và bidlint trên hồ sơ giả lập, lịch máy, bảng giá, bảo lãnh và quỹ giờ. Nêu phần trùng với Dleex, VDT Tools và Tender Radar. | Chỉ chạy hai bộ xử lý ở định dạng đầu vào tương ứng. Sáu nguồn khác trong phụ lục chưa được kiểm thử trực tiếp. |
-| 3.2 Khác biệt | 5 | 3 / 10 | 6–9 | [Bảy việc khác cả hai sau gộp](ROBUSTNESS.md). Bác thêm hai việc bất kỳ, giữ mẫu số 15 thì còn 5/15. | Bác ba việc còn 4/15. Bác hai và thêm hai việc chung còn 5/17. Cách chọn tính năng chưa được BTC xác nhận. |
-| 3.3 Tiếp cận thị trường | 5 | 2, 5 / 9, 12 | 17–19 | Qua tư vấn dự toán tiếp cận 10 doanh nghiệp, thử với 3 đội, đề nghị 2 đội mua bản cục bộ. Tính điểm hòa vốn riêng của gói SmartBot và hỗ trợ. | Kế hoạch chưa có đối tác cam kết, chưa đo tỷ lệ mua lại hoặc chi phí bán hàng. |
-| 4.1 Cơ sở ứng dụng AI | 5 | 5–6 / 12–13 | 12–16 | So trực tiếp khớp tên, từ có trọng số, Naive Bayes và bộ lọc trên tình huống phù hợp. Chỉ ra việc nên dùng quy tắc. | Phạm vi đã rõ. Không suy ra hiệu quả ngoài dữ liệu thử. |
-| 4.2 Phương pháp AI | 15 | 5–7 / 12–14 | 12–16, 19, 22 | Tách tìm đoạn với đọc ngữ cảnh. Đo nhầm phiên bản khi cấp sẵn ba đoạn. Đặt điều kiện giữ SmartBot, có phương án cục bộ và dự toán chi phí. | Bộ nối mô phỏng. Chưa đo lợi ích tăng thêm, độ trễ hay chi phí thực tế của API VNPT. |
-| 4.3 Đánh giá | 5 | 4, 6 / 11, 13 | 10–14, 16, 20–21 | Đo lỗi dẫn sai khi thiếu câu đích, tách thử nghiệm đã biết mẫu và kiểm tra mới. Có kế hoạch chia 10/20 theo dự án, hai người gắn nhãn và tiêu chí dừng. | Đủ phương pháp cho vòng ý tưởng. Các chỉ tiêu thực địa vẫn là mục tiêu. |
-| 5.1 Luồng nghiệp vụ | 5 | 1, 4–5 / 8, 11–12 | 3–5, 15, 20 | Có nhánh thiếu dữ liệu, đối chiếu nguồn, ghi chú, xuất, sửa và kiểm lại. | Slide chưa minh họa trọn quá trình nạp lại và so thay đổi sau sửa. |
-| 5.2 Kiến trúc | 5 | 5, 7 / 12, 14 | 15–16, 22 | Sơ đồ hai chiều từ trình duyệt qua máy chủ đến SmartBot. Chỉ gửi phần đã duyệt, kiểm lại trích dẫn và chuyển duyệt tay. | Luồng OCR và phân quyền chưa được mô tả chi tiết như nhánh văn bản. |
-| 5.3 Phạm vi MVP | 5 | 7 / 14 | 22 | Một quyết định nghiệp vụ, người phụ trách, ca có và thiếu bằng chứng, thử mất kết nối, đầu ra và phần hoãn. | Có thể nghiệm thu riêng phần cục bộ. Phần gọi thật cần được cấp tài khoản. |
-| 6.1 Dữ liệu | 5 | 4, 6–7 / 11, 13–14 | 10–11, 20–23 | Hai HSMT gốc 219 trang, bốn ngưỡng công khai, sáu công tác và dữ liệu mô phỏng. Kế hoạch xin mỗi đội 10 bộ đã đóng thầu. | Chưa có HSDT khách hàng được phép sử dụng hoặc người gắn nhãn độc lập. Danh mục mới có ba mã TCVN. |
-| 6.2 Rủi ro | 5 | 5, 7 / 12, 14 | 15–16, 20, 22 | Kết nối mặc định tắt, giới hạn đoạn, kiểm nguyên văn, chuyển duyệt tay, quy định xóa và quyền truy cập. | Chưa kiểm chứng mã hóa riêng, phân quyền, thu hồi và xóa dữ liệu trong môi trường nhiều người. |
+| Tiêu chí | Tối đa | Trang VI / EN | Slide | Bằng chứng và giới hạn |
+|---|---:|---|---|---|
+| 1.1 Bám sát đề 06 | 5 | 1 / 7 | 2–5 | Đo số gói mỗi giờ và lỗi còn sót. Tách việc chọn gói khỏi quyết định cuối cùng của bên mời thầu. |
+| 1.2 Người dùng | 5 | 1,4 / 7,10 | 2–5,14 | Tách trưởng phòng, kỹ sư và người duyệt chi. Có căn cứ về việc tìm gói và công việc kỹ sư, chưa xác nhận người mua thực tế. |
+| 1.3 Xác thực vấn đề | 10 | 1,2,5 / 7,8,11 | 2,5,11 | Có vụ việc tại Đắk Lắk, Tam Phước, Lâm Đồng và hai hồ sơ công khai. Chưa xác định tần suất sai bản và thiệt hại trung bình của đội cầu đường. |
+| 2.1 Giá trị đề xuất | 5 | 1,2 / 7,8 | 3–5,16 | Từ hợp đồng 62 xuống 59 tỷ đến chọn bản 02 hoặc yêu cầu tài liệu bổ sung. Mỗi phát hiện dẫn đến một hành động có người phụ trách. |
+| 2.2 Quy mô áp dụng | 5 | 4 / 10 | 14 | Có 2.024 doanh nghiệp tham chiếu. Khoảng 101–405 đội phụ thuộc giả định 5–20%. Chưa biết bao nhiêu đội thực sự đạt 14 gói mỗi tháng. |
+| 2.3 Tác động dự kiến | 5 | 4,5 / 10,11 | 13,15 | Có điểm hòa vốn và kịch bản lỗ, tính cả công sửa. Chưa đo thực địa mốc 90 phút và mức giảm 30% hay khả năng tận dụng giờ dư. |
+| 3.1 Cạnh tranh | 5 | 3,6 / 9,12 | 9,12 | Chạy PCM, bidlint và phần tìm đoạn của Tender Radar. Thừa nhận khi đối thủ tốt hơn. Dleex, VDT Tools, Bid Intelligence và CostFlow-EX mới đối chiếu mô tả. |
+| 3.2 Khác biệt | 5 | 6 / 12 | 12 | Khác 7/15 việc so với cả hai bộ xử lý đã thử. Loại hai còn 5/15. Phạm vi rộng hơn từng bộ xử lý, mẫu số chưa được công nhận và có thể thay đổi. |
+| 3.3 Mô hình và tiếp cận | 5 | 4 / 10 | 13–14 | Có kênh tiếp cận, thử 10–3–2, trần chi phí tìm khách và điều kiện dùng AI. Chi phí hỗ trợ, thời gian duy trì và tỷ lệ chuyển đổi chưa đo. |
+| 4.1 Lý do dùng AI | 5 | 2,3 / 8,9 | 5–10 | Chỉ ra giới hạn của xếp hạng từng đoạn và trường hợp quy tắc đủ dùng. Chưa biết tần suất gặp cách dẫn chiếu lạ cần đến AI. |
+| 4.2 Phương pháp AI | 15 | 2,3,5 / 8,9,11 | 5–10,16 | Có đối chứng cùng đầu vào, kiểm tra thiếu nguồn, cơ chế từ chối và cách phối hợp SmartBot. Dữ liệu pháp lý khác nghiệp vụ thi công. Quy tắc biết mẫu đạt trần, bộ nối chưa đo SmartBot thật. |
+| 4.3 Đánh giá | 5 | 3,5 / 9,11 | 8–10,15 | Khóa cách chia nhóm và chọn ngưỡng trước khi chạy. Định nghĩa đơn vị lỗi, mẫu số, điều kiện giữ AI và cách tách dự án. |
+| 5.1 Luồng nghiệp vụ | 5 | 1,2 / 7,8 | 2–5,16 | Đủ nhánh dừng, yêu cầu thêm bản, mở nguồn, ghi quyết định, xuất báo cáo, thay tệp và kiểm lại. Có ví dụ xuyên suốt. |
+| 5.2 Kiến trúc | 5 | 1,2,5 / 7,8,11 | 5–7,16 | Nêu rõ nơi lưu tệp, chủ thể duyệt, máy chủ giữ khóa, định dạng trao đổi nội bộ, giới hạn gửi và thời điểm xóa trạng thái. Có đường lui khi mất mạng. |
+| 5.3 MVP | 5 | 5 / 11 | 16 | Một quyết định có thể nghiệm thu bằng bản 02 hoặc bản 03 vắng mặt. Có mốc thử, vai trò, đầu ra và phần OCR hoãn lại. |
+| 6.1 Dữ liệu | 5 | 3,5 / 9,11 | 8–11,15 | Có dữ liệu ngoài, HSMT thật, mẫu thử và kế hoạch xin quyền. Chưa có HSDT được phép sử dụng kèm nhãn kỹ sư độc lập. |
+| 6.2 Quản trị rủi ro | 5 | 1,2,5 / 7,8,11 | 7,15–16 | Giới hạn phần gửi, tách báo cáo liên gói và có quy trình xóa. Chưa thực thi phân quyền theo vai trò hoặc kiểm chứng lưu giữ ở đầu dịch vụ. |
 
-## Cách kiểm tra bằng chứng
+## Kiểm tra nguồn
 
-- [Dữ liệu công khai và mã chạy lại](PUBLIC.md) phân biệt phép thử số đã chuẩn hóa, câu tự viết và nhập PDF gốc. Chỉ tiêu 16/16 áp dụng cho nhánh quyết định của một điều kiện. Các trang khớp trong hai PDF là kiểm tra chọn lọc.
-- [Đối chứng PCM và phép thử trên 18 mục](TESTS.md) cùng [thử nghiệm tìm kiếm ban đầu](EVIDENCE.md) dùng phiên bản cũ đã cố định. Bảng 8 tác vụ ở đó là mốc lịch sử. Bảng 10 việc trong PUBLIC.md là bước trung gian. [Danh sách 12 việc](PROTOCOL-32.md) thêm nhập PDF và xử lý lại khi thay tệp.
-- [Mã ứng dụng](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/a5a60a26d0045d64909a393471ba6193e37a705b) có lịch máy, bảng giá, bảo lãnh và phân bổ giờ rà. Tài liệu khách hàng và kết quả từ API thật chưa có trong các thử nghiệm.
-
-## Ba câu hỏi khi phản biện
-
-**Vì sao cần SmartBot nếu quy tắc chọn đúng 24/24?** Quy tắc được viết sau khi thấy cấu trúc câu. Với mẫu ổn định, dùng quy tắc. Trên cách viết mới, chỉ giữ SmartBot nếu cải thiện ít nhất 10 điểm phần trăm khi tìm cách gọi khác, không tăng dẫn sai lúc thiếu đáp án và chi phí nằm trong ngân sách.
-
-**Nếu gộp tên và tiêu chuẩn rồi bác hai việc mới thì sao?** Còn đếm hợp đồng, rà tính nhất quán, loại biện pháp đã hủy, tìm máy trùng lịch và rà sai dòng giá. [Phân tích độ nhạy](ROBUSTNESS.md) giữ cả hai việc bị bác trong mẫu số. Bảo lãnh và giờ do đội nhập. Các ví dụ kiểm tra hành vi trên dữ liệu giả lập.
-
-**Có ai đồng ý trả tiền chưa?** Chưa. Hai đội là mục tiêu thử bán. Nếu mỗi đội trả 1,5 triệu đồng/tháng và cần 300.000 đồng hỗ trợ, 26 đội mới đủ bù riêng phí gói GenAI 01 cùng chi phí hỗ trợ. Phép tính chỉ có ý nghĩa nếu điều khoản cho phép dùng chung hạn mức và tách dữ liệu.
+- [Kế hoạch khóa trước khi chạy](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/tree/ff0c3cf) và [kết quả FastViLR, Tender Radar, 54 biến thể chỉ dẫn](EXPERIMENT.md). Hai tập có mục tiêu khác nhau. FastViLR có nhãn tìm đoạn từ nguồn ngoài. Các biến thể chỉ dẫn do nhóm viết. Không có kết quả đối chứng SmartBot thật.
+- [Dữ kiện công khai, hai HSMT và câu mô phỏng](PUBLIC.md). Phép thử 16/16 dùng điều kiện đã chuẩn hóa. [Thử nghiệm ban đầu](EVIDENCE.md) và [18 hạng mục giả lập](TESTS.md) là dữ liệu phát triển.
+- [So sánh 15 việc](ROBUSTNESS.md) và [21 cặp](results36.json). Chưa chạy đủ 15 tác vụ với các công cụ thương mại được nhắc tới.
+- [Mã nguồn ứng dụng](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/6831864) có kiểm tra xuất báo cáo một gói và xuất liên gói. Chọn chỉ dẫn là thao tác của kỹ sư. Chưa có chức năng xác thực quyền của người nhận báo cáo.

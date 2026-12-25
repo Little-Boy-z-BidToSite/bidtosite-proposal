@@ -4,14 +4,14 @@
 
 ## Bộ tài liệu song ngữ
 
-- [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 14 trang. Tiếng Việt ở trang 1–7, tiếng Anh ở trang 8–14.
-- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 23 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
+- [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 12 trang. Tiếng Việt ở trang 1–6, tiếng Anh ở trang 7–12.
+- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 16 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
 - [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 66 giây, có phụ đề song ngữ và không có âm thanh. Video bổ trợ là tùy chọn.
 - [Bảng rà soát 17 tiêu chí](REVIEW.md) ghi rõ trang, slide và giới hạn của từng bằng chứng. [Phép thử PCM và 18 hạng mục mới](TESTS.md) dùng [ứng dụng BidToSite](https://github.com/Little-Boy-z-BidToSite/bidtosite-app).
 
-**Mục 3.2** ở trang 3 và 10, slide 6–9. [Bảng 15 việc sau gộp](ROBUSTNESS.md) ghi nhận bảy việc cho đầu ra khác cả PCM và bidlint trong cấu hình đã thử. Bác thêm hai việc, giữ mẫu số 15 thì còn 5/15 (33,33%). Xem [cách thử trước khi triển khai](PROTOCOL-36.md), [bốn tổ hợp đầu vào và 21 cặp bị bác](results36.json), [mốc đối chiếu lịch máy và giá](MERGED.md) cùng [đối chiếu ban đầu và sáu giải pháp liên quan](COMPARISON.md). Tỷ lệ do nhóm tính, chưa được BTC xác nhận.
+**Mục 3.2** ở trang 6 và 12, slide 12. [Bảng 15 việc sau gộp](ROBUSTNESS.md) ghi nhận bảy việc cho đầu ra khác cả PCM và bidlint trong cấu hình đã thử. Bác thêm hai việc, giữ mẫu số 15 thì còn 5/15 (33,33%). Xem [cách thử trước khi triển khai](PROTOCOL-36.md), [bốn tổ hợp đầu vào và 21 cặp bị bác](results36.json), [mốc đối chiếu lịch máy và giá](MERGED.md) cùng [đối chiếu ban đầu và sáu giải pháp liên quan](COMPARISON.md). Tỷ lệ do nhóm tính, chưa được BTC xác nhận.
 
-[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. Xem [phiên bản ứng dụng đã kiểm tra](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/a5a60a2). Chưa sử dụng hồ sơ dự thầu của khách hàng.
+[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. Xem [phép thử FastViLR và chọn phiên bản](EXPERIMENT.md) và [ứng dụng có chức năng tách báo cáo](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/6831864). Chưa sử dụng hồ sơ dự thầu của khách hàng.
 
 Số trang và số slide do đội lựa chọn cho bản song ngữ. Kiểm tra lại định dạng và dung lượng từng trường trên cổng khi nộp.
 
@@ -21,16 +21,16 @@ Trong hồ sơ cầu An Phú giả lập, nhà thầu đạt cả sáu điều k
 
 In a synthetic An Phú Bridge bid, the contractor passes all six identified eligibility checks, yet five alerts remain. Page two even names a different bridge. BidToSite helps managers allocate engineering time and helps engineers compare construction methods with tender requirements, standards and the bill of quantities. Rules check numeric thresholds. A local model ranks passages describing how work is done. Engineers open the source, record decisions and export a report. The team plans to measure tenders screened per engineering hour and critical errors remaining after review. If selected, the team will test whether VNPT SmartBot can identify supporting text or abstain when evidence is missing.
 
-## Đối chiếu thang điểm vòng 1
+## Cách đọc bộ hồ sơ
 
-| Nhóm | Điểm tối đa | Trang VI / EN | Slide | Bằng chứng chính |
-|---|---:|---|---|---|
-| Phù hợp | 20 | 1, 3–4 / 8, 10–11 | 2–5, 10–11, 20, 23 | Vai trò người dùng, vụ Khánh Hòa, điều kiện công khai và lỗi PDF |
-| Giá trị và tiềm năng | 15 | 1–2, 5–6 / 8–9, 12–13 | 3–5, 17–19, 21 | Quy mô, giờ công, chi phí và điều kiện dừng |
-| Đổi mới sáng tạo | 15 | 2–4 / 9–11 | 6–11, 17–19 | Đối chứng PCM và bidlint, 21 cách bỏ hai việc và kế hoạch tiếp cận |
-| Phương pháp AI | 25 | 4–7 / 11–14 | 10–16, 21–22 | Xếp hạng, phiên bản bị hủy, cách xử lý khi thiếu đáp án |
-| Thiết kế và kiến trúc | 15 | 1, 5, 7 / 8, 12, 14 | 3–5, 15–16, 22 | Luồng dữ liệu, kiểm tra dẫn chứng và đầu ra MVP |
-| Khả thi và rủi ro | 10 | 4–7 / 11–14 | 15–16, 20–23 | Quyền sử dụng, tệp gốc, lỗi trích dẫn và mất kết nối |
+| Nội dung | Trang VI / EN | Slide |
+|---|---|---|
+| Hai quyết định tại cầu An Phú | 1 / 7 | 2–4 |
+| Chọn bản áp dụng, tích hợp VNPT SmartBot | 2 / 8 | 5–7 |
+| Đánh giá AI và dữ liệu công khai | 3, 5 / 9, 11 | 8–11 |
+| Đối chứng và khác biệt | 6 / 12 | 12 |
+| Giá thử, kênh tiếp cận | 4 / 10 | 13–14 |
+| Kế hoạch thử nghiệm và nghiệm thu | 5 / 11 | 15–16 |
 
 ## Kịch bản thuyết trình trực tiếp trong 100 giây
 
@@ -50,7 +50,7 @@ Kịch bản này dành cho người thao tác ứng dụng khi trình bày. Vid
 
 **Đã tích hợp VNPT đến đâu?** Bộ nối cho SmartBot đã kiểm thử bằng phản hồi giả lập qua giao thức nội bộ. Tài khoản và ánh xạ API của BTC còn thiếu. SmartReader OCR là kế hoạch. Demo chính chạy bộ quy tắc, truy xuất và mô hình cục bộ. Không trình bày kết quả này như hiệu năng VNPT.
 
-**Khi nào mức phí dự kiến hợp lý?** Kiểm chứng mức 1,5 triệu đồng/đội/tháng bằng số giờ tiết kiệm sau khi tính thời gian xử lý cảnh báo sai. Với giả định 200.000 đồng/giờ, cần tiết kiệm 7,5 giờ. Nếu một giờ chỉ tạo ra 80.000 đồng, cần tiết kiệm 18,75 giờ.
+**Khi nào mức phí dự kiến hợp lý?** Bản cục bộ thử giá 490.000 đồng mỗi đội mỗi tháng. Nếu bớt 27 phút mỗi gói với giá trị giờ công 80.000 đồng, 10 gói còn âm 130.000 đồng, 14 gói dư 14.000 đồng và 20 gói dư 230.000 đồng. Chưa đo thực địa. Chi phí SmartBot phải được đánh giá riêng.
 
 **Dữ liệu có rời thiết bị không?** Chế độ cục bộ lưu văn bản ở IndexedDB. Chỉ khi có cấu hình và kỹ sư xác nhận mới gửi tên công tác cùng các đoạn xem trước. Cần quy trình ẩn danh, phân quyền, mã hóa và thỏa thuận lưu trữ trước khi dùng hồ sơ thật.
 
