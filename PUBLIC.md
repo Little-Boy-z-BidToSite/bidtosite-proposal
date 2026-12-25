@@ -1,6 +1,6 @@
 # Thử trên dữ kiện công khai / Public evidence
 
-Ngày đối chiếu 25/12/2026. Dữ liệu về bên mời thầu gồm số liệu được chép tay và tên công tác rút gọn. Nhóm tự viết các câu thử, dùng hồ sơ nhà thầu giả lập. Không sao chép hay chia sẻ hồ sơ dự thầu của doanh nghiệp. Chưa đo khả năng đọc nguyên tệp, tỷ lệ thắng thầu hoặc chất lượng API VNPT.
+Ngày đối chiếu 25/12/2026. Dữ liệu về bên mời thầu gồm số liệu được chép tay và tên công tác rút gọn. Nhóm tự viết các câu thử, dùng hồ sơ nhà thầu giả lập. Không sao chép hay chia sẻ hồ sơ dự thầu của doanh nghiệp. Mục 6 kiểm tra có chọn lọc trên hai PDF gốc. Chưa đo độ chính xác toàn hồ sơ, tỷ lệ thắng thầu hoặc chất lượng API VNPT.
 
 ## 1. Doanh thu tối thiểu ở mục 2.2
 
@@ -58,11 +58,35 @@ Trong danh mục mở rộng, bốn đầu ra chuyên ngành chiếm 4/10. Gộp
 ## 5. Nhu cầu và giá
 
 - [Chia sẻ của giám đốc Việt Hoàng](https://dauthau.asia/news/tin-tuc/tu-co-hoi-dau-tien-den-nguon-viec-on-dinh-nho-tiep-can-thi-truong-msc-voi-dauthau-info-1933.html) do nhà cung cấp đăng mô tả việc dùng VIP1 để tìm cơ hội. Đây là bằng chứng thứ cấp về hành vi tìm gói. Chưa xác nhận nhu cầu mua BidToSite của doanh nghiệp đó.
+- [DauThau.info](https://dauthau.asia/news/blog/thong-cao-dauthau-info-van-de-xam-pham-ban-quyen-du-lieu-cua-tap-chi-lsvn-1915.html) tự công bố hàng nghìn khách hàng trả phí cho dịch vụ liên quan. Chưa kiểm toán độc lập. Không dùng con số này để ước tính số đội sẽ mua BidToSite.
 - [ThauSo](https://thauso.vn/) niêm yết gói Chuyên nghiệp 499.000 đồng/tháng và gói Doanh nghiệp 1.499K. Phạm vi và số tài khoản khác nhau. Không suy ra mức sẵn lòng trả cho BidToSite.
 - [SmartBot GenAI 01](https://vnptai.io/smartbot/vi/price) công bố 30.250.000 đồng/tháng cho 50.000 yêu cầu. 605 đồng mỗi yêu cầu chỉ đạt khi dùng hết. Với hai đội, mỗi đội 200 lượt/tháng, nếu phải mua cả gói thì chi phí hiệu dụng là 75.625 đồng/lượt. Với phí 1,5 triệu và 0,3 triệu hỗ trợ mỗi đội, cần tròn lên 26 đội để bù riêng gói đó và hỗ trợ, trước các chi phí khác và chỉ khi điều kiện dịch vụ cho phép. Bản thử 1 tháng có 3.000 lượt, chưa xác nhận hỗ trợ đúng API. Không giả định được dùng chung dữ liệu hay dùng thử cho thương mại.
 - [Thông số SmartBot](https://vnptai.io/smartbot/vi/engine-specs) nêu khả năng duy trì ngữ cảnh và tạo văn bản theo khuôn. Chưa xác minh đầu ra JSON, thời hạn lưu, cách tách phiên và quyền dùng API của BTC. Trước khi có xác nhận, không gửi hồ sơ thật.
 
-## Reproduction
+## 6. Đọc trực tiếp hai PDF của Petrolimex
+
+1. [Vật tư dự phòng cột bơm năm 2024](https://files.petrolimex.com.vn/pdfs/f9503416073847b2912fe157194820f2/7fa1c7d475814b87bd49aec57f1d5f9f/9.%20HSMT%20-%20Mua%20v%E1%BA%ADt%20t%C6%B0%20d%E1%BB%B1%20ph%C3%B2ng%20c%E1%BB%99t%20b%C6%A1m%20n%C4%83m%202024.pdf), 87 trang. Gói hàng hóa dùng để kiểm tra cách đọc số tiền ngoài lĩnh vực xây lắp.
+2. [Gói 03 xây dựng cửa hàng xăng dầu Hồng Líu](https://files.petrolimex.com.vn/pdfs/cbc5a16c41994e3ea41da8a6840b392e/2885d4fc238641ff8f44f5c9318fcd73/HO%20SO%20MOI%20THAU.pdf), 132 trang. Dùng để kiểm tra chữ tiếng Việt và cụm từ chuyên ngành.
+
+[Phép thử trên trình duyệt](pdf-check.py) mở lần lượt hai tệp gốc qua hàm nhập PDF của ứng dụng, dùng hồ sơ năng lực mẫu. Chỉ kiểm tra các vị trí sau. Số trang tính từ 1 theo thứ tự trang PDF.
+
+| Tệp và dấu hiệu | Trước, 22a0abb | [Sau sửa, 17ce48b](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/commit/17ce48b300d4905f47b178d7169b618916897eef) |
+|---|---|---|
+| 1. Doanh thu 750 triệu đồng | Tìm được số, chưa nhận thành điều kiện | Nhận thành điều kiện ở trang 28 và 34 |
+| 2. Tên cửa hàng sau chuẩn hóa | Không tìm thấy | Trang 3, 74 và 117 |
+| 2. Cụm “cút nhựa PVC” ở trang 35 | Không khớp | Khớp |
+| Trang không trích được chữ | 1 và 2 của tệp 1, trang 1 của tệp 2 | Không đổi |
+| Kết luận ứng dụng | Cả hai cần kiểm tra | Cả hai cần kiểm tra |
+
+Bản sửa dựa vào khoảng cách giữa ký tự và nối dòng trong cùng trang khi đọc ngưỡng doanh thu. Đây là kiểm thử hồi quy sau khi biết lỗi. Tìm thấy cụm từ chưa xác nhận việc bóc tách toàn bảng khối lượng. Tổng 219 trang là quy mô đầu vào. Cả hai đều là hồ sơ mời thầu, chưa có hồ sơ dự thầu của khách hàng.
+
+Download the linked files locally in the order above. The script checks both SHA-256 hashes and blocks browser requests outside the local app. Start the app at 17ce48b with npm run dev -- --host 127.0.0.1 --port 5173 --strictPort after npm ci. Install Python Playwright and its Chromium browser. In the proposal checkout run the following command, omitting --verify when observing the older version.
+
+~~~sh
+python pdf-check.py /path/pump.pdf /path/hongliu.pdf --verify
+~~~
+
+## Reproduction of sections 1–4
 
 Use the sibling checkouts and Python environment from [TESTS.md](TESTS.md). Use the frozen app at 22a0abb, and ee74567 in a separate checkout for the before column. All commands run offline after setup. Paths below assume a shell in the proposal folder.
 
