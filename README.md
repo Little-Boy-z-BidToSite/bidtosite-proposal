@@ -4,14 +4,16 @@
 
 ## Bộ tài liệu song ngữ
 
-- [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 12 trang. Tiếng Việt ở trang 1–6, tiếng Anh ở trang 7–12.
-- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 17 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
-- [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 66 giây, có phụ đề song ngữ và không có âm thanh. Video bổ trợ là tùy chọn.
+- [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 14 trang. Tiếng Việt ở trang 1–7, tiếng Anh ở trang 8–14.
+- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 20 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
+- [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 66 giây, có phụ đề song ngữ và không có âm thanh. Video tùy chọn giữ bản trước, chưa có phần khảo sát mới.
 - [Bảng rà soát 17 tiêu chí](REVIEW.md) ghi rõ trang, slide và giới hạn của từng bằng chứng. [Phép thử PCM và 18 hạng mục mới](TESTS.md) dùng [ứng dụng BidToSite](https://github.com/Little-Boy-z-BidToSite/bidtosite-app).
 
-**Mục 3.2** ở trang 6 và 12, slide 13. [Bảng 15 việc sau gộp](ROBUSTNESS.md) ghi nhận bảy việc cho đầu ra khác cả PCM và bidlint trong cấu hình đã thử. Bác thêm hai việc, giữ mẫu số 15 thì còn 5/15 (33,33%). Xem [cách thử trước khi triển khai](PROTOCOL-36.md), [bốn tổ hợp đầu vào và 21 cặp bị bác](results36.json), [mốc đối chiếu lịch máy và giá](MERGED.md) cùng [đối chiếu ban đầu và sáu giải pháp liên quan](COMPARISON.md). Tỷ lệ do nhóm tính, chưa được BTC xác nhận.
+**Mục 3.2** ở trang 7 và 14, slide 15–16. [Cách đếm và giới hạn](REALITY.md) cho thấy 10/21 việc cho kết quả khác cả PCM và bidlint sau khi gộp cảnh báo tên và phiên bản. Gộp thêm lịch máy với bảo lãnh rồi bác bất kỳ hai việc còn **7/20 (35%)**. Gộp luôn số đêm trước khi bác hai thì còn 6/19 (31,58%). Xem [quy tắc đã chốt](PROTOCOL-39.md) và [16 ca cùng các cặp bị bác](results39.json). Phạm vi là hai bộ xử lý đã thử. BTC chưa xác nhận cách chia việc.
 
-[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. [HSMT thứ ba và phép thử OCR](OCR.md) kiểm tra thêm sáu chuỗi số và tình huống thiếu lớp chữ. Xem [phép thử FastViLR và chọn phiên bản](EXPERIMENT.md) và [ứng dụng có chức năng tách báo cáo](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/a55d6d7). Chưa sử dụng hồ sơ dự thầu của khách hàng.
+**Thử khảo sát** ở trang 2 và 9, slide 5–6. Trong [ứng dụng](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/cb737f4), chọn cầu An Phú → Khảo sát → Nạp ví dụ VT-07. Đổi báo giá, kiểm tra xác nhận nào còn hiệu lực. Ảnh tùy chọn chỉ lưu trên máy. Khoản 60 triệu và hai đêm thiếu là giả lập.
+
+[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. [HSMT thứ ba và phép thử OCR](OCR.md) kiểm tra thêm sáu chuỗi số và tình huống thiếu lớp chữ. Xem [phép thử FastViLR và chọn phiên bản](EXPERIMENT.md) và [ứng dụng có chức năng tách báo cáo](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/cb737f4). Chưa sử dụng hồ sơ dự thầu của khách hàng.
 
 Số trang và số slide do đội lựa chọn cho bản song ngữ. Kiểm tra lại định dạng và dung lượng từng trường trên cổng khi nộp.
 

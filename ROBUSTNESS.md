@@ -1,5 +1,7 @@
 # Mục 3.2 • Gộp hai cảnh báo và bác thêm hai việc
 
+Xem [bản mới gộp thêm hai việc lịch và bác hai việc](REALITY.md). Dưới đây là mốc trước phần khảo sát.
+
 **Kết quả theo cách đếm của nhóm là 5/15 = 33,33%.** Giữ nguyên cả hai việc bị bác trong mẫu số. Tỷ lệ áp dụng cho hai bộ xử lý đã thử. Đây không phải điểm thi, độ chính xác hay mức khác biệt so với toàn thị trường.
 
 [Thể lệ Track 1](https://vnptai.io/sovereign-intelligence-now) nêu ngưỡng 30% tính năng cốt lõi. BTC chưa xác nhận danh sách của nhóm. [Bản trước](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/blob/c5db89b/MERGED.md) có 14 việc. Sau gộp còn 13 việc, bác thêm hai thì chỉ đạt 3/13. Nhóm [chốt thêm hai nhu cầu](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/blob/996ea0d/PROTOCOL-36.md) trước khi [triển khai tính toán](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/commit/a0f50f7), [đưa vào giao diện](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/a5a60a26d0045d64909a393471ba6193e37a705b) rồi [công bố kết quả](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/blob/c5c66c9/results36.json). Cả hai việc mới đều được tính vào mẫu số.
