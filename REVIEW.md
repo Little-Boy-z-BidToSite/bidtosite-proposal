@@ -1,6 +1,6 @@
 # BidToSite • Đối chiếu 17 tiêu chí vòng 1
 
-[Proposal](BidToSite-Proposal-VI-EN.docx) và [slide](BidToSite-Pitch-VI-EN.pptx) tại [7ff7bad](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/tree/7ff7bad). Đối chiếu [thang điểm Track 1](https://vnptai.io/sovereign-intelligence-now) ngày 25/12/2026. Trang tiếng Anh tương ứng bằng trang tiếng Việt cộng sáu. Các số slide bao gồm ghi chú và nguồn.
+[Proposal](BidToSite-Proposal-VI-EN.docx) và [slide](BidToSite-Pitch-VI-EN.pptx) tại [76c184a](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/tree/76c184a). Đối chiếu [thang điểm Track 1](https://vnptai.io/sovereign-intelligence-now) ngày 25/12/2026. Trang tiếng Anh tương ứng bằng trang tiếng Việt cộng sáu. Các số slide bao gồm ghi chú và nguồn.
 
 | Tiêu chí | Tối đa | Trang VI / EN | Slide | Bằng chứng và giới hạn |
 |---|---:|---|---|---|
