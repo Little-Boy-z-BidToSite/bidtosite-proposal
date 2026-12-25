@@ -1,0 +1,55 @@
+{
+  "primary": [
+    {
+      "page": 27,
+      "value": "330.000",
+      "app_text": true,
+      "local_ocr": true
+    },
+    {
+      "page": 27,
+      "value": "90",
+      "app_text": true,
+      "local_ocr": true
+    },
+    {
+      "page": 27,
+      "value": "50.000.000",
+      "app_text": true,
+      "local_ocr": true
+    },
+    {
+      "page": 27,
+      "value": "120",
+      "app_text": true,
+      "local_ocr": true
+    },
+    {
+      "page": 27,
+      "value": "20",
+      "app_text": true,
+      "local_ocr": true
+    },
+    {
+      "page": 30,
+      "value": "5.603.078.000",
+      "app_text": true,
+      "local_ocr": true
+    }
+  ],
+  "secondary": {
+    "image_only_app": "Kh\u00f4ng c\u00f3 l\u1edbp v\u0103n b\u1ea3n. H\u00e3y d\u00f9ng b\u1ea3n \u0111\u00e3 OCR ho\u1eb7c d\u00e1n n\u1ed9i dung.",
+    "turnover_fields_page_30": [
+      "C\u1ea7n ki\u1ec3m tra",
+      "C\u1ea7n ki\u1ec3m tra"
+    ],
+    "pymupdf": [
+      false,
+      true,
+      false,
+      false,
+      true,
+      false
+    ]
+  }
+}
