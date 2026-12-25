@@ -123,7 +123,7 @@ const cues=fs.readFileSync(path.join(__dirname,'../BidToSite-Demo-VI-EN.srt'),'u
   return {a,b,vi,en,t:titles[i],chapter:chapters[i<3?0:i<6?1:i<8?2:i<11?3:i<15?4:5]}
 })
 if(cues.length!==17 || cues.at(-1).b!==100 || cues.some(({a},i)=>a!==(cues[i-1]?.b??0))) throw Error('Check caption timing')
-const W=1920,H=1080,FPS=30,paper='#f1f7f5',navy='#063e37',teal='#007b66',mint='#8aebcb',amber='#a04416'
+const W=1920,H=1080,FPS=30,paper='#f1f5fa',navy='#102944',teal='#006e79',mint='#86f1de',amber='#a04416'
 const canvas=createCanvas(W,H),g=canvas.getContext('2d')
 const clamp=v=>Math.max(0,Math.min(1,v))
 const ease=v=>1-Math.pow(1-clamp(v),3)
@@ -147,31 +147,31 @@ function header(c,t,hero){
  if(!hero){
   g.drawImage(images.logo,72,46,56,56)
   label('BidToSite',142,90,43,fg,700)
-  label('Cầu An Phú   /   An Phú Bridge',420,86,29,'#47716c',500)
+  label('Cầu An Phú   /   An Phú Bridge',420,86,29,'#47617a',500)
  }else label('VNPT AI HACKATHON 2026     /     TRACK 1     /     06',82,84,28,mint,700)
- if(hero)rect(1348,31,534,80,'#003c33ef',16)
- label('Dữ liệu giả lập   /   Simulated data',1840,85,29,hero?'#c2ede1':'#42645e',500,680,'right')
- if(!hero)rect(80,132,1760,2,'#d6e5e0')
+ if(hero)rect(1348,31,534,80,'#102944ef',16)
+ label('Dữ liệu giả lập   /   Simulated data',1840,85,29,hero?'#c2ede1':'#435d75',500,680,'right')
+ if(!hero)rect(80,132,1760,2,'#d8e3ed')
 }
 function footer(c,t){
- rect(0,817,W,263,'#043930')
+ rect(0,817,W,263,'#102944')
  const a=clamp(t/.24)
  g.save();g.globalAlpha=a
  const vi=label(c.vi,960,919+10*(1-a),44,'white',700,1784,'center')
  const en=label(c.en,960,993+10*(1-a),38,'#b6e8d9',400,1784,'center')
  if(vi<33||en<29)throw Error('Caption too small: '+vi+' / '+en)
  g.restore()
- rect(0,1071,W,9,'#15594e')
- rect(0,1071,W*(c.a+t)/100,9,'#46ddae')
+ rect(0,1071,W,9,'#274660')
+ rect(0,1071,W*(c.a+t)/100,9,'#55dfc9')
 }
 function hero(c,t){
  const end=c.a>0
- rect(0,0,W,820,'#024638')
+ rect(0,0,W,820,'#102944')
  const scale=1.16+.012*t
  let w=2172*scale,h=724*scale
  g.drawImage(images.bridge,1918-w*.91,400-h/2,w,h)
  const shade=g.createLinearGradient(0,0,1590,0)
- shade.addColorStop(0,'#003d33');shade.addColorStop(.36,'#003d33ed');shade.addColorStop(.8,'#003d3322');shade.addColorStop(1,'#003d3300')
+ shade.addColorStop(0,'#102944');shade.addColorStop(.36,'#102944ed');shade.addColorStop(.8,'#10294422');shade.addColorStop(1,'#10294400')
  rect(0,0,W,820,shade)
  header(c,t,true)
  g.save();g.translate(0,32*(1-ease(t/.65)))
@@ -216,7 +216,7 @@ function panel(key,sec,alpha,shift){
  const pulse=ease((sec-.26)/.35)
  g.globalAlpha=alpha*pulse
  g.lineWidth=4
- g.strokeStyle=['flag','hold','nights','reopen','missing'].includes(key)?'#ec782d':key==='ask'||key==='follow'?'#8aebcb':'#0ca782'
+ g.strokeStyle=['flag','hold','nights','reopen','missing'].includes(key)?'#ec782d':key==='ask'||key==='follow'?'#86f1de':'#0ca782'
  g.beginPath();g.roundRect(x+a-6,y+b-5,c+12,d+10,10);g.stroke()
  g.restore()
 }
@@ -229,13 +229,13 @@ function draw(i,t){
  header(cue,t,false)
  const [n,v,e]=cue.chapter
  label(n+'   /   '+v,76,248,29,teal,700,456)
- label(e,76,288,24,'#537871',600)
+ label(e,76,288,24,'#47617a',600)
  const warm=['flag','nights','hold','reopen','cost'].includes(key)
  const rise=1-ease(t/.54)
  g.save();g.translate(-18*rise,0);g.globalAlpha=1-.6*rise
  label(big,68,477,126,warm?amber:teal,700,472)
  label(vi,75,574,48,navy,700,483)
- label(en,76,633,37,'#44655f',400,485)
+ label(en,76,633,37,'#435d75',400,485)
  if(key==='cost')label('5%  →  3.8%',76,703,37,amber,600)
  if(key==='nights')label('10 − 8 = 2',76,703,37,amber,600)
  if(key==='reopen')label('11 − 8 = 3',76,703,37,amber,600)
