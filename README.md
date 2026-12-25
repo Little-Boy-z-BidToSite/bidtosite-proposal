@@ -11,7 +11,7 @@
 
 **Mục 3.2** ở trang 6 và 12, slide 12. [Bảng 15 việc sau gộp](ROBUSTNESS.md) ghi nhận bảy việc cho đầu ra khác cả PCM và bidlint trong cấu hình đã thử. Bác thêm hai việc, giữ mẫu số 15 thì còn 5/15 (33,33%). Xem [cách thử trước khi triển khai](PROTOCOL-36.md), [bốn tổ hợp đầu vào và 21 cặp bị bác](results36.json), [mốc đối chiếu lịch máy và giá](MERGED.md) cùng [đối chiếu ban đầu và sáu giải pháp liên quan](COMPARISON.md). Tỷ lệ do nhóm tính, chưa được BTC xác nhận.
 
-[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. Xem [phép thử FastViLR và chọn phiên bản](EXPERIMENT.md) và [ứng dụng có chức năng tách báo cáo](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/6831864). Chưa sử dụng hồ sơ dự thầu của khách hàng.
+[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. [HSMT thứ ba và phép thử OCR](OCR.md) kiểm tra thêm sáu chuỗi số và tình huống thiếu lớp chữ. Xem [phép thử FastViLR và chọn phiên bản](EXPERIMENT.md) và [ứng dụng có chức năng tách báo cáo](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/6831864). Chưa sử dụng hồ sơ dự thầu của khách hàng.
 
 Số trang và số slide do đội lựa chọn cho bản song ngữ. Kiểm tra lại định dạng và dung lượng từng trường trên cổng khi nộp.
 
