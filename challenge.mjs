@@ -41,7 +41,7 @@ try{
   return {item,answer,pages}
  })
  for(const mode of ['pool','reversed','absent','long','withdrawn','withdrawn-absent']){
-  const sum={first:0,secondOrThird:0,outside:0,returned:0}
+  const sum={first:0,secondOrThird:0,outside:0,returned:0,filterCorrect:0,filterEmpty:0}
   const pool=cases.flatMap(({pages,item})=>mode.startsWith('withdrawn')?pages.map(p=>p.endsWith('đơn giá.')?'Đã hủy phương án sau, không dùng cho gói này. Định vị '+item+', kiểm tra cao độ trước khi lắp đặt và cố định bu lông neo.':p):pages)
   if(mode==='reversed')pool.reverse()
   if(mode==='long')for(let i=0;i<246;i++)pool.splice(i,0,'Báo cáo tuần số '+i+' về lịch họp và tình hình giải ngân.')
@@ -50,6 +50,9 @@ try{
    b.docs.bptc.pages=pages
    const results=rank(b,item)
    for(const r of results)assert.equal(pages[r.ref.page-1],r.text)
+   const afterFilter=results.find(r=>!/(đã hủy|chưa có biện pháp|không thực hiện|đã bỏ yêu cầu|bảng đơn giá)/i.test(r.text))
+   sum.filterEmpty+=Number(!afterFilter)
+   sum.filterCorrect+=Number(afterFilter?.text===answer)
    const pos=results.findIndex(r=>r.text===answer)
    sum[pos===0?'first':pos>0?'secondOrThird':'outside']++
    sum.returned+=Number(results.length>0)
