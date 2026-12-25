@@ -13,14 +13,16 @@ const server=await createServer({configFile:false,root,server:{middlewareMode:tr
 try{
  const {seed}=await server.ssrLoadModule('/src/model.ts')
  const {assess,audit}=await server.ssrLoadModule('/src/engine.ts')
- const rows=[]
- for(const change of [0,7,8,9,10]){
+ const rows=[],factorial=[]
+ for(const mask of [0,1,2,4,8,3,5,6,7,9,10,11,12,13,14,15]){
+  const changes=[7,8,9,10].filter((_,i)=>mask & (1<<i))
+  const change=changes[0]??0
   const db=seed(),b=db.bids[0]
-  const values=[85,change===7?59:62,40]
-  const name=change===8?'Xây dựng cầu Bình An':b.name
-  const edition=change===9?1995:2023
+  const values=[85,changes.includes(7)?59:62,40]
+  const name=changes.includes(8)?'Xây dựng cầu Bình An':b.name
+  const edition=changes.includes(9)?1995:2023
   const item='Lắp đặt khe co giãn'
-  const passage=(change===10?'Phương án đã hủy: ':'')+item+'. Định vị, kiểm tra cao độ và siết bu lông neo.'
+  const passage=(changes.includes(10)?'Phương án đã hủy: ':'')+item+'. Định vị, kiểm tra cao độ và siết bu lông neo.'
   const criteria=['Số hợp đồng tương tự: tối thiểu 2 hợp đồng. Giá trị mỗi hợp đồng tương tự từ 60 tỷ đồng.',
    'Tên dự án: '+b.name,'Đối chiếu phiên bản TCVN 2737 trong danh mục hiện hành.',item]
   const evidence=['Giá trị mỗi hợp đồng tương tự: '+values.join(', ')+' tỷ đồng.',
@@ -34,17 +36,21 @@ try{
   const old=a.issues.find(x=>x.title.includes('2737:1995'))
   const outputs=[Number(count.actual),id?[id.ref.page,id.related.page]:null,
    old?[old.ref.page,old.detail.match(/TCVN 2737:2023/)[0]]:null,a.coverage[0].match?.page??null]
-  assert.deepEqual(outputs,[change===7?1:2,change===8?[2,1]:null,change===9?[4,'TCVN 2737:2023']:null,change===10?null:3])
-  assert.equal(decision.result,change===7?'Cần liên danh':'Đạt')
+  assert.deepEqual(outputs,[changes.includes(7)?1:2,changes.includes(8)?[2,1]:null,changes.includes(9)?[4,'TCVN 2737:2023']:null,changes.includes(10)?null:3])
+  assert.equal(decision.result,changes.includes(7)?'Cần liên danh':'Đạt')
   const counts=[]
   for (const x of values) for (const y of values) if(x!==y){
    const z=values.find(v=>v!==x && v!==y)
    const a=assess(b,{...db.sampleProfile,contracts:[x,y,z].join('\n')})
    counts.push(Number(a.checks.find(c=>c.label.startsWith('Số hợp đồng')).actual))
   }
-  assert.deepEqual(counts,Array(6).fill(change===7?1:2))
-  rows.push({change,criteria,evidence,values,edition,outputs,counts})
+  assert.deepEqual(counts,Array(6).fill(changes.includes(7)?1:2))
+  factorial.push({changes,outputs})
+  if(changes.length<=1)rows.push({change,criteria,evidence,values,edition,outputs,counts})
  }
+ // Secondary test only. No new features or extra points.
+ assert.equal(new Set(factorial.map(r=>JSON.stringify(r.outputs))).size,16)
+ if(process.argv[4])fs.writeFileSync(process.argv[4],JSON.stringify(factorial,null,2))
  fs.writeFileSync(process.argv[3],JSON.stringify(rows,null,2))
  console.log(rows.map(({change,outputs})=>[change,outputs]))
 }finally{await server.close()}

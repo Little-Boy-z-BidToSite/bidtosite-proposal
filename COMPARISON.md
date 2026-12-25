@@ -42,6 +42,19 @@ PCM ghép đúng mục, cả bốn nhãn vẫn là COMPLIANT. bidlint đưa nộ
 - **Cấp sẵn số đếm.** Với ba giá trị cùng khóa, bidlint so một giá trị phù hợp nhất. Đảo đủ sáu thứ tự cho ra 4 PASS trước và 2 PASS sau. BidToSite luôn đếm 2 trước và 1 sau. Khi chạy bidlint riêng cho từng hợp đồng rồi dùng Python đếm PASS, kết quả khớp. Giao lại số đếm, bidlint đổi PASS thành DEVIATION. Chỉ tính việc tự tổng hợp theo điều kiện, không tính phép so số.
 - **Cấp sẵn năm.** Nếu đặt trước điều kiện năm bằng 2023, bidlint nhận ra 1995 khác 2023. Việc 09 đòi tìm bản thay thế khi chưa biết trước năm đích. Danh mục cục bộ rất nhỏ, chưa thay thế việc tra cứu của kỹ sư. Tên dự án có chuẩn ngay trong gói, còn bản TCVN phụ thuộc nguồn ngoài gói. Vì vậy hai việc có nguồn và cách sửa khác nhau.
 
+### Vì sao đếm riêng tên dự án và phiên bản?
+
+Sau lượt đối chứng, nhóm [chạy đủ 16 tổ hợp](combinations32.json) trên BidToSite với bốn thay đổi bật hoặc tắt độc lập. Cả 16 bộ đầu ra khớp kỳ vọng. Năm đầu vào ban đầu được giữ nguyên. Với số hợp đồng và biện pháp cố định, bảng dưới đây cho thấy hai cảnh báo thay đổi riêng rẽ.
+
+| Tên trong biện pháp | TCVN 2737 | Báo sai tên | Chỉ bản thay thế |
+|---|---|---|---|
+| An Phú | 2023 | Không | Không |
+| Bình An | 2023 | Trang 2 ↔ 1 | Không |
+| An Phú | 1995 | Không | Trang 4 → 2023 |
+| Bình An | 1995 | Trang 2 ↔ 1 | Trang 4 → 2023 |
+
+Đổi tên không làm mất cảnh báo phiên bản và ngược lại. Sửa tên cần đối chiếu dự án. Với phiên bản, kỹ sư cần tra [VSQI](https://tieuchuan.vsqi.gov.vn/tieuchuan/view?sohieu=TCVN+2737%3A1995) và xem điều kiện hợp đồng trước khi chấp nhận hoặc sửa. Tách biệt về hành vi là căn cứ cho cách đếm này. Hội đồng vẫn có thể gộp hai việc theo nghiệp vụ cấp cao hơn. Đây là thử nghiệm bổ sung trên ứng dụng, không làm tăng tử số, không phải 16 hồ sơ độc lập.
+
 ### Hai đầu quy trình
 
 [Trình nạp PCM](https://github.com/RichieGarafola/proposal-compliance-matrix/blob/0f7e329e7d858f84f5c1414dac494f7e3deda209/src/data_loader.py) đọc CSV, không mở được HSMT.pdf mẫu. [Giao diện PCM](https://github.com/RichieGarafola/proposal-compliance-matrix/blob/0f7e329e7d858f84f5c1414dac494f7e3deda209/app/main.py) lọc, chọn và tải báo cáo. [Lược đồ xuất thiếu sót](https://github.com/RichieGarafola/proposal-compliance-matrix/blob/0f7e329e7d858f84f5c1414dac494f7e3deda209/src/matrix_builder.py) không lưu trạng thái duyệt và ghi chú. [Phép thử trình duyệt](lifecycle32.py) của BidToSite mở PDF, kiểm tra nguồn, xử lý một trong bốn cảnh báo, nạp lại vẫn còn ba. Thay bằng tệp có cùng nội dung nhưng tên khác, xác nhận xóa kết quả cũ, bốn cảnh báo mở lại và ghi chú cũ không còn trong báo cáo. Bản hiện tại xóa kết quả duyệt khi thay tệp, chưa có lịch sử phiên bản như [bidlint](https://github.com/yigitcan-ozturk/bidlint/tree/6e1b9592c0020283e356f1ae787ecd83343ba714). Xem thêm [hai PDF Petrolimex](PUBLIC.md#6-đọc-trực-tiếp-hai-pdf-của-petrolimex).
@@ -78,7 +91,7 @@ Dleex đặc biệt gần ở nghiệp vụ biện pháp thi công, VDT Tools g�
 Use clean checkouts at the three commits linked above. Install the app with npm ci. Use Python 3.11, pandas 3.0.0, scikit-learn 1.8.0, pypdf 6.9.1 and Playwright with Chromium. From the app root start npm run dev -- --host 127.0.0.1 --port 5173 --strictPort. In another shell at that root run the following with paths adjusted to your checkouts.
 
 ~~~sh
-node ../bidtosite-proposal/pairs32.mjs . ../paired32.json
+node ../bidtosite-proposal/pairs32.mjs . ../paired32.json ../combinations32.json
 python -X utf8 ../bidtosite-proposal/compare32.py . ../pcm ../bidlint ../paired32.json
 python -X utf8 ../bidtosite-proposal/lifecycle32.py
 ~~~

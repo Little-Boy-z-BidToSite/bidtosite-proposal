@@ -1,0 +1,241 @@
+[
+  {
+    "changes": [],
+    "outputs": [
+      2,
+      null,
+      null,
+      3
+    ]
+  },
+  {
+    "changes": [
+      7
+    ],
+    "outputs": [
+      1,
+      null,
+      null,
+      3
+    ]
+  },
+  {
+    "changes": [
+      8
+    ],
+    "outputs": [
+      2,
+      [
+        2,
+        1
+      ],
+      null,
+      3
+    ]
+  },
+  {
+    "changes": [
+      9
+    ],
+    "outputs": [
+      2,
+      null,
+      [
+        4,
+        "TCVN 2737:2023"
+      ],
+      3
+    ]
+  },
+  {
+    "changes": [
+      10
+    ],
+    "outputs": [
+      2,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "changes": [
+      7,
+      8
+    ],
+    "outputs": [
+      1,
+      [
+        2,
+        1
+      ],
+      null,
+      3
+    ]
+  },
+  {
+    "changes": [
+      7,
+      9
+    ],
+    "outputs": [
+      1,
+      null,
+      [
+        4,
+        "TCVN 2737:2023"
+      ],
+      3
+    ]
+  },
+  {
+    "changes": [
+      8,
+      9
+    ],
+    "outputs": [
+      2,
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        "TCVN 2737:2023"
+      ],
+      3
+    ]
+  },
+  {
+    "changes": [
+      7,
+      8,
+      9
+    ],
+    "outputs": [
+      1,
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        "TCVN 2737:2023"
+      ],
+      3
+    ]
+  },
+  {
+    "changes": [
+      7,
+      10
+    ],
+    "outputs": [
+      1,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "changes": [
+      8,
+      10
+    ],
+    "outputs": [
+      2,
+      [
+        2,
+        1
+      ],
+      null,
+      null
+    ]
+  },
+  {
+    "changes": [
+      7,
+      8,
+      10
+    ],
+    "outputs": [
+      1,
+      [
+        2,
+        1
+      ],
+      null,
+      null
+    ]
+  },
+  {
+    "changes": [
+      9,
+      10
+    ],
+    "outputs": [
+      2,
+      null,
+      [
+        4,
+        "TCVN 2737:2023"
+      ],
+      null
+    ]
+  },
+  {
+    "changes": [
+      7,
+      9,
+      10
+    ],
+    "outputs": [
+      1,
+      null,
+      [
+        4,
+        "TCVN 2737:2023"
+      ],
+      null
+    ]
+  },
+  {
+    "changes": [
+      8,
+      9,
+      10
+    ],
+    "outputs": [
+      2,
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        "TCVN 2737:2023"
+      ],
+      null
+    ]
+  },
+  {
+    "changes": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "outputs": [
+      1,
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        "TCVN 2737:2023"
+      ],
+      null
+    ]
+  }
+]
