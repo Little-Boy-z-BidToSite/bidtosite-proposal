@@ -5,15 +5,21 @@
 ## Bộ tài liệu song ngữ
 
 - [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 12 trang. Tiếng Việt ở trang 1–6, tiếng Anh ở trang 7–12.
-- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 16 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
+- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 17 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
 - [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 66 giây, có phụ đề song ngữ và không có âm thanh. Video bổ trợ là tùy chọn.
 - [Bảng rà soát 17 tiêu chí](REVIEW.md) ghi rõ trang, slide và giới hạn của từng bằng chứng. [Phép thử PCM và 18 hạng mục mới](TESTS.md) dùng [ứng dụng BidToSite](https://github.com/Little-Boy-z-BidToSite/bidtosite-app).
 
-**Mục 3.2** ở trang 6 và 12, slide 12. [Bảng 15 việc sau gộp](ROBUSTNESS.md) ghi nhận bảy việc cho đầu ra khác cả PCM và bidlint trong cấu hình đã thử. Bác thêm hai việc, giữ mẫu số 15 thì còn 5/15 (33,33%). Xem [cách thử trước khi triển khai](PROTOCOL-36.md), [bốn tổ hợp đầu vào và 21 cặp bị bác](results36.json), [mốc đối chiếu lịch máy và giá](MERGED.md) cùng [đối chiếu ban đầu và sáu giải pháp liên quan](COMPARISON.md). Tỷ lệ do nhóm tính, chưa được BTC xác nhận.
+**Mục 3.2** ở trang 6 và 12, slide 13. [Bảng 15 việc sau gộp](ROBUSTNESS.md) ghi nhận bảy việc cho đầu ra khác cả PCM và bidlint trong cấu hình đã thử. Bác thêm hai việc, giữ mẫu số 15 thì còn 5/15 (33,33%). Xem [cách thử trước khi triển khai](PROTOCOL-36.md), [bốn tổ hợp đầu vào và 21 cặp bị bác](results36.json), [mốc đối chiếu lịch máy và giá](MERGED.md) cùng [đối chiếu ban đầu và sáu giải pháp liên quan](COMPARISON.md). Tỷ lệ do nhóm tính, chưa được BTC xác nhận.
 
-[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. [HSMT thứ ba và phép thử OCR](OCR.md) kiểm tra thêm sáu chuỗi số và tình huống thiếu lớp chữ. Xem [phép thử FastViLR và chọn phiên bản](EXPERIMENT.md) và [ứng dụng có chức năng tách báo cáo](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/6831864). Chưa sử dụng hồ sơ dự thầu của khách hàng.
+[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. [HSMT thứ ba và phép thử OCR](OCR.md) kiểm tra thêm sáu chuỗi số và tình huống thiếu lớp chữ. Xem [phép thử FastViLR và chọn phiên bản](EXPERIMENT.md) và [ứng dụng có chức năng tách báo cáo](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/a55d6d7). Chưa sử dụng hồ sơ dự thầu của khách hàng.
 
 Số trang và số slide do đội lựa chọn cho bản song ngữ. Kiểm tra lại định dạng và dung lượng từng trường trên cổng khi nộp.
+
+## Các phép thử bổ sung
+
+- [64 lượt mô phỏng, hai tình huống bảo lãnh và ngưỡng hòa vốn](PILOT.md). Thời gian sàng lọc trong nghiên cứu là của hệ thống khác.
+- [Bảng mở thầu cầu Vantage](BRIDGE.md). Không quy đổi thời gian máy thành thời gian kỹ sư.
+- [So với Tender Radar cục bộ và công thức chuyên biệt](DECISIONS.md). Nếu loại hai việc và gộp tiếp hai việc lịch, kết quả còn 4/14, dưới 30%.
 
 ## Tóm tắt dùng trên cổng thi
 
@@ -27,10 +33,10 @@ In a synthetic An Phú Bridge bid, the contractor passes all six identified elig
 |---|---|---|
 | Hai quyết định tại cầu An Phú | 1 / 7 | 2–4 |
 | Chọn bản áp dụng, tích hợp VNPT SmartBot | 2 / 8 | 5–7 |
-| Đánh giá AI và dữ liệu công khai | 3, 5 / 9, 11 | 8–11 |
-| Đối chứng và khác biệt | 6 / 12 | 12 |
-| Giá thử, kênh tiếp cận | 4 / 10 | 13–14 |
-| Kế hoạch thử nghiệm và nghiệm thu | 5 / 11 | 15–16 |
+| Đánh giá AI và dữ liệu công khai | 1, 3, 5, 6 / 7, 9, 11, 12 | 8–12 |
+| Đối chứng và khác biệt | 6 / 12 | 13 |
+| Giá thử, kênh tiếp cận | 4 / 10 | 14–15 |
+| Kế hoạch thử nghiệm và nghiệm thu | 5 / 11 | 16–17 |
 
 ## Kịch bản thuyết trình trực tiếp trong 100 giây
 
