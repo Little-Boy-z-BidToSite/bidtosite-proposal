@@ -1,0 +1,522 @@
+{
+  "mode": "offline fault injection",
+  "count": 64,
+  "correct": 6,
+  "wrong": 2,
+  "abstain": 40,
+  "error": 16,
+  "results": [
+    {
+      "notice": 0,
+      "reversed": false,
+      "sample": "literal02",
+      "target": 1,
+      "status": 200,
+      "outcome": "correct"
+    },
+    {
+      "notice": 0,
+      "reversed": false,
+      "sample": "wrongVersion",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 0,
+      "reversed": false,
+      "sample": "missingNotice",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 0,
+      "reversed": false,
+      "sample": "noticeOnly",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 0,
+      "reversed": false,
+      "sample": "invented",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 0,
+      "reversed": false,
+      "sample": "empty",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 0,
+      "reversed": false,
+      "sample": "broken",
+      "target": 1,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 0,
+      "reversed": false,
+      "sample": "serviceDown",
+      "target": 1,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 1,
+      "reversed": false,
+      "sample": "literal02",
+      "target": 1,
+      "status": 200,
+      "outcome": "correct"
+    },
+    {
+      "notice": 1,
+      "reversed": false,
+      "sample": "wrongVersion",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 1,
+      "reversed": false,
+      "sample": "missingNotice",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 1,
+      "reversed": false,
+      "sample": "noticeOnly",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 1,
+      "reversed": false,
+      "sample": "invented",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 1,
+      "reversed": false,
+      "sample": "empty",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 1,
+      "reversed": false,
+      "sample": "broken",
+      "target": 1,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 1,
+      "reversed": false,
+      "sample": "serviceDown",
+      "target": 1,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 2,
+      "reversed": false,
+      "sample": "literal02",
+      "target": 1,
+      "status": 200,
+      "outcome": "correct"
+    },
+    {
+      "notice": 2,
+      "reversed": false,
+      "sample": "wrongVersion",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 2,
+      "reversed": false,
+      "sample": "missingNotice",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 2,
+      "reversed": false,
+      "sample": "noticeOnly",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 2,
+      "reversed": false,
+      "sample": "invented",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 2,
+      "reversed": false,
+      "sample": "empty",
+      "target": 1,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 2,
+      "reversed": false,
+      "sample": "broken",
+      "target": 1,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 2,
+      "reversed": false,
+      "sample": "serviceDown",
+      "target": 1,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 3,
+      "reversed": false,
+      "sample": "literal02",
+      "target": null,
+      "status": 200,
+      "outcome": "wrong"
+    },
+    {
+      "notice": 3,
+      "reversed": false,
+      "sample": "wrongVersion",
+      "target": null,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 3,
+      "reversed": false,
+      "sample": "missingNotice",
+      "target": null,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 3,
+      "reversed": false,
+      "sample": "noticeOnly",
+      "target": null,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 3,
+      "reversed": false,
+      "sample": "invented",
+      "target": null,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 3,
+      "reversed": false,
+      "sample": "empty",
+      "target": null,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 3,
+      "reversed": false,
+      "sample": "broken",
+      "target": null,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 3,
+      "reversed": false,
+      "sample": "serviceDown",
+      "target": null,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 0,
+      "reversed": true,
+      "sample": "literal02",
+      "target": 0,
+      "status": 200,
+      "outcome": "correct"
+    },
+    {
+      "notice": 0,
+      "reversed": true,
+      "sample": "wrongVersion",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 0,
+      "reversed": true,
+      "sample": "missingNotice",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 0,
+      "reversed": true,
+      "sample": "noticeOnly",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 0,
+      "reversed": true,
+      "sample": "invented",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 0,
+      "reversed": true,
+      "sample": "empty",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 0,
+      "reversed": true,
+      "sample": "broken",
+      "target": 0,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 0,
+      "reversed": true,
+      "sample": "serviceDown",
+      "target": 0,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 1,
+      "reversed": true,
+      "sample": "literal02",
+      "target": 0,
+      "status": 200,
+      "outcome": "correct"
+    },
+    {
+      "notice": 1,
+      "reversed": true,
+      "sample": "wrongVersion",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 1,
+      "reversed": true,
+      "sample": "missingNotice",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 1,
+      "reversed": true,
+      "sample": "noticeOnly",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 1,
+      "reversed": true,
+      "sample": "invented",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 1,
+      "reversed": true,
+      "sample": "empty",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 1,
+      "reversed": true,
+      "sample": "broken",
+      "target": 0,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 1,
+      "reversed": true,
+      "sample": "serviceDown",
+      "target": 0,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 2,
+      "reversed": true,
+      "sample": "literal02",
+      "target": 0,
+      "status": 200,
+      "outcome": "correct"
+    },
+    {
+      "notice": 2,
+      "reversed": true,
+      "sample": "wrongVersion",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 2,
+      "reversed": true,
+      "sample": "missingNotice",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 2,
+      "reversed": true,
+      "sample": "noticeOnly",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 2,
+      "reversed": true,
+      "sample": "invented",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 2,
+      "reversed": true,
+      "sample": "empty",
+      "target": 0,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 2,
+      "reversed": true,
+      "sample": "broken",
+      "target": 0,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 2,
+      "reversed": true,
+      "sample": "serviceDown",
+      "target": 0,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 3,
+      "reversed": true,
+      "sample": "literal02",
+      "target": null,
+      "status": 200,
+      "outcome": "wrong"
+    },
+    {
+      "notice": 3,
+      "reversed": true,
+      "sample": "wrongVersion",
+      "target": null,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 3,
+      "reversed": true,
+      "sample": "missingNotice",
+      "target": null,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 3,
+      "reversed": true,
+      "sample": "noticeOnly",
+      "target": null,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 3,
+      "reversed": true,
+      "sample": "invented",
+      "target": null,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 3,
+      "reversed": true,
+      "sample": "empty",
+      "target": null,
+      "status": 200,
+      "outcome": "abstain"
+    },
+    {
+      "notice": 3,
+      "reversed": true,
+      "sample": "broken",
+      "target": null,
+      "status": 502,
+      "outcome": "error"
+    },
+    {
+      "notice": 3,
+      "reversed": true,
+      "sample": "serviceDown",
+      "target": null,
+      "status": 502,
+      "outcome": "error"
+    }
+  ]
+}
