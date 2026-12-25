@@ -4,10 +4,12 @@
 
 ## Bộ tài liệu song ngữ
 
-- [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 12 trang. Tiếng Việt ở trang 1–6, tiếng Anh ở trang 7–12.
-- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 16 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
+- [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 14 trang. Tiếng Việt ở trang 1–7, tiếng Anh ở trang 8–14.
+- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 20 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
 - [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 66 giây, có phụ đề song ngữ và không có âm thanh. Video bổ trợ là tùy chọn.
 - [Bảng rà soát 17 tiêu chí](REVIEW.md) ghi rõ trang, slide và giới hạn của từng bằng chứng. [Phép thử PCM và 18 hạng mục mới](TESTS.md) dùng [ứng dụng BidToSite](https://github.com/Little-Boy-z-BidToSite/bidtosite-app).
+
+[Bằng chứng công khai và cách chạy lại](PUBLIC.md) gồm bốn ngưỡng doanh thu, sáu hạng mục, hai bộ thử ngữ cảnh và hai PDF gốc. Xem [phiên bản ứng dụng đã kiểm tra](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/17ce48b). Chưa sử dụng hồ sơ dự thầu của khách hàng.
 
 Số trang và số slide do đội lựa chọn cho bản song ngữ. Kiểm tra lại định dạng và dung lượng từng trường trên cổng khi nộp.
 
@@ -21,12 +23,12 @@ In a synthetic An Phú Bridge bid, the contractor passes all six identified elig
 
 | Nhóm | Điểm tối đa | Trang VI / EN | Slide | Bằng chứng chính |
 |---|---:|---|---|---|
-| Phù hợp | 20 | 1, 3 / 7, 9 | 2–5, 16 | Khảo sát, vụ Khánh Hòa và hai quyết định trên gói An Phú |
-| Giá trị và tiềm năng | 15 | 1–2 / 7–8 | 3–5, 12–13 | Quy mô thử, giá trị sau phí và độ nhạy theo giờ công |
-| Đổi mới | 15 | 2–3 / 8–9 | 6, 12–13 | Ba phép thử với PCM, đối thủ và kế hoạch tiếp cận |
-| Phương pháp AI | 25 | 4–5 / 10–11 | 7–11, 14 | Thử xếp hạng, phương án đã hủy, thiếu bằng chứng và kế hoạch kiểm định |
-| Thiết kế và kiến trúc | 15 | 1, 4, 6 / 7, 10, 12 | 3–5, 10–11, 15 | Ảnh ứng dụng, quyền duyệt, đường đi dữ liệu và đầu ra của MVP |
-| Khả thi và rủi ro | 10 | 5–6 / 11–12 | 10–11, 14–16 | Điều kiện dùng dữ liệu, lỗi trích dẫn, mất mạng và giới hạn của bản thử |
+| Phù hợp | 20 | 1, 3–4 / 8, 10–11 | 2–5, 7–8, 17, 20 | Vai trò người dùng, vụ Khánh Hòa, điều kiện công khai và lỗi PDF |
+| Giá trị và tiềm năng | 15 | 1–2, 5–6 / 8–9, 12–13 | 3–5, 14–16, 18 | Quy mô, giờ công, chi phí và điều kiện dừng |
+| Đổi mới sáng tạo | 15 | 2–4 / 9–11 | 6–8, 14–16 | Đối chứng PCM, cách đếm khác biệt và kế hoạch tiếp cận |
+| Phương pháp AI | 25 | 4–7 / 11–14 | 7–13, 18–19 | Xếp hạng, phiên bản bị hủy, cách xử lý khi thiếu đáp án |
+| Thiết kế và kiến trúc | 15 | 1, 5, 7 / 8, 12, 14 | 3–5, 12–13, 19 | Luồng dữ liệu, kiểm tra dẫn chứng và đầu ra MVP |
+| Khả thi và rủi ro | 10 | 4–7 / 11–14 | 12–13, 17–20 | Quyền sử dụng, tệp gốc, lỗi trích dẫn và mất kết nối |
 
 ## Kịch bản thuyết trình trực tiếp trong 100 giây
 
