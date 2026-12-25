@@ -4,29 +4,33 @@
 
 ## Bộ tài liệu song ngữ
 
-- [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 8 trang. Tiếng Việt ở trang 1–4, tiếng Anh ở trang 5–8.
-- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 13 slide Việt–Anh và ghi chú thuyết trình kèm nguồn.
-- [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 66 giây, có phụ đề song ngữ, không có âm thanh. Video bổ trợ cho proposal.
-- [Ứng dụng và hướng dẫn chạy](https://github.com/Little-Boy-z-BidToSite/bidtosite-app). Không đưa khóa API hay tài liệu khách hàng vào bộ nộp.
+- [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 10 trang. Tiếng Việt ở trang 1–5, tiếng Anh ở trang 6–10.
+- [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 14 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
+- [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 66 giây, có phụ đề song ngữ và không có âm thanh. Video bổ trợ là tùy chọn.
+- [Bảng rà soát 17 tiêu chí](REVIEW.md) ghi rõ trang, slide và giới hạn của từng bằng chứng. [Phép thử có thể chạy lại](EVIDENCE.md) dùng [ứng dụng BidToSite](https://github.com/Little-Boy-z-BidToSite/bidtosite-app).
+
+Số trang và số slide do đội lựa chọn cho bản song ngữ. Kiểm tra lại định dạng và dung lượng từng trường trên cổng khi nộp.
 
 ## Tóm tắt dùng trên cổng thi
 
-BidToSite giúp đội đấu thầu xây dựng sàng lọc nhiều cơ hội hơn với cùng số kỹ sư. Phần mềm đối chiếu năng lực với hồ sơ mời thầu, sau đó rà tên dự án, địa điểm, cấp công trình, tiêu chuẩn và hạng mục thi công. Trong hồ sơ cầu An Phú giả lập, nhà thầu đạt 6/6 tiêu chí nhưng vẫn còn 5 cảnh báo. Kỹ sư mở nguồn, ghi nhận cách xử lý và xuất báo cáo. Mô hình cục bộ ưu tiên các đoạn mô tả thao tác. Vòng 2 dự kiến dùng VNPT SmartBot để tìm bằng chứng khi cách diễn đạt khác nhau và SmartReader cho tài liệu quét.
+Trong hồ sơ cầu An Phú giả lập, nhà thầu đạt cả sáu điều kiện năng lực đã nhận diện nhưng vẫn còn năm cảnh báo, trong đó có tên một cây cầu khác ở trang 2. BidToSite giúp trưởng phòng chọn gói để giao cho kỹ sư và giúp kỹ sư đối chiếu biện pháp thi công với hồ sơ mời thầu, tiêu chuẩn và bảng tiên lượng. Bộ quy tắc kiểm tra các ngưỡng số. Mô hình cục bộ xếp hạng đoạn mô tả thao tác. Kỹ sư mở nguồn, ghi cách xử lý và xuất báo cáo. Nhóm sẽ đo số gói sàng lọc mỗi giờ và lỗi nghiêm trọng còn sót. Nếu đi tiếp, nhóm dự kiến thử VNPT SmartBot để chọn bằng chứng hoặc trả về kết quả rỗng khi thiếu căn cứ.
 
-BidToSite helps construction bid teams screen more opportunities with the same engineers. It checks company qualifications against tender requirements, then compares the method statement with project facts, standards and the bill of quantities. In a synthetic bridge case, the bidder passes six checks but receives five technical alerts. Engineers open the source, record decisions and export a report. A local classifier prioritizes passages describing actual work. The round-two plan uses VNPT SmartBot to find evidence across wording variations and SmartReader for scanned pages.
+In a synthetic An Phú Bridge bid, the contractor passes all six identified eligibility checks, yet five alerts remain. Page two even names a different bridge. BidToSite helps managers allocate engineering time and helps engineers compare construction methods with tender requirements, standards and the bill of quantities. Rules check numeric thresholds. A local model ranks passages describing how work is done. Engineers open the source, record decisions and export a report. The team plans to measure tenders screened per engineering hour and critical errors remaining after review. If selected, the team will test whether VNPT SmartBot can identify supporting text or abstain when evidence is missing.
 
 ## Đối chiếu thang điểm vòng 1
 
-| Nội dung | Điểm tối đa | Bằng chứng |
-|---|---:|---|
-| Phù hợp | 20 | Trang 1 và 5, ví dụ cầu ở Lâm Đồng, vai trò của kỹ sư và trưởng phòng |
-| Giá trị và tiềm năng | 15 | Trang 1 và 5, giả định 20 hồ sơ, 15 giờ tiết kiệm và giá thử |
-| Đổi mới | 15 | Trang 2 và 6, đối chiếu Excel, AutogenAI, hai tính năng chuyên ngành cần kiểm chứng |
-| Phương pháp AI | 25 | Trang 3–4 và 7–8, slide 7–10 và 13, phép thử có đối chứng |
-| Thiết kế và kiến trúc | 15 | Slide 3–10 và video từ ứng dụng thật |
-| Khả thi và rủi ro | 10 | Trang 3–4 và 7–8, quyền chia sẻ, giả lập dữ liệu, giới hạn và kế hoạch tích hợp |
+| Nhóm | Điểm tối đa | Trang VI / EN | Slide | Bằng chứng chính |
+|---|---:|---|---|---|
+| Phù hợp | 20 | 1 / 6 | 2–5 | Lỗi sao chép, hai người dùng và hai quyết định trên gói An Phú |
+| Giá trị và tiềm năng | 15 | 1–2 / 6–7 | 3–5, 11–12 | Quy mô thử và ba kịch bản giá trị thời gian sau phí |
+| Đổi mới | 15 | 2 / 7 | 6, 11–12 | Ba công cụ đối chiếu, bốn tác vụ chuyên ngành và kế hoạch tiếp cận |
+| Phương pháp AI | 25 | 3–4 / 8–9 | 7–10, 13 | Cặp câu dễ nhầm, ba cách tìm kiếm, hai ca trượt và kế hoạch kiểm định |
+| Thiết kế và kiến trúc | 15 | 1, 3, 5 / 6, 8, 10 | 3–5, 9–10, 14 | Ảnh ứng dụng, quyền duyệt, đường đi dữ liệu và đầu ra của MVP |
+| Khả thi và rủi ro | 10 | 4–5 / 9–10 | 9–10, 13–14 | Điều kiện dùng dữ liệu, lỗi trích dẫn, mất mạng và giới hạn của bản thử |
 
-## Kịch bản trực tiếp
+## Kịch bản thuyết trình trực tiếp trong 100 giây
+
+Kịch bản này dành cho người thao tác ứng dụng khi trình bày. Video đính kèm có thời lượng riêng là 66 giây.
 
 | Mốc | Thao tác và lời dẫn |
 |---|---|
@@ -38,11 +42,11 @@ BidToSite helps construction bid teams screen more opportunities with the same e
 
 ## Câu hỏi cần sẵn sàng trả lời
 
-**Kết quả 10/12 chứng minh được gì?** Phép thử nội bộ đo đoạn đúng ở vị trí đầu, gồm 12 cặp giả lập có đoạn nhiễu và tên gần nghĩa đã biết. Chưa dùng để suy ra độ chính xác ngoài thực tế. Hai tình huống thất bại là nạo vét và đóng cọc tre. Có thể chạy lại trong repo ứng dụng.
+**Kết quả 10/12 chứng minh được gì?** Trong 12 truy vấn trên cùng 24 đoạn giả lập, khớp tên đưa câu đích lên đầu 1 lần, thêm trọng số và tên khác được 2 lần, thêm Naive Bayes được 10 lần. Chưa dùng để suy ra độ chính xác ngoài thực tế. Hai tình huống thất bại là nạo vét và đóng cọc tre. Khi bỏ đáp án, cả 12 truy vấn vẫn trả gợi ý. Xem [cách chạy lại](EVIDENCE.md).
 
-**Điểm nào đã dùng VNPT?** Bộ nối cho SmartBot đã kiểm thử bằng phản hồi giả lập qua giao thức nội bộ. Tài khoản và ánh xạ API của BTC còn thiếu. SmartReader OCR là kế hoạch. Demo chính chạy bộ quy tắc, truy xuất và mô hình cục bộ. Không trình bày kết quả này như hiệu năng VNPT.
+**Đã tích hợp VNPT đến đâu?** Bộ nối cho SmartBot đã kiểm thử bằng phản hồi giả lập qua giao thức nội bộ. Tài khoản và ánh xạ API của BTC còn thiếu. SmartReader OCR là kế hoạch. Demo chính chạy bộ quy tắc, truy xuất và mô hình cục bộ. Không trình bày kết quả này như hiệu năng VNPT.
 
-**Vì sao khách hàng trả phí?** Kiểm chứng mức 1,5 triệu đồng/đội/tháng bằng số giờ tiết kiệm sau khi tính thời gian xử lý cảnh báo sai. Với giả định 200.000 đồng/giờ, khách hàng cần tiết kiệm tối thiểu 7,5 giờ để bù chi phí dịch vụ.
+**Khi nào mức phí dự kiến hợp lý?** Kiểm chứng mức 1,5 triệu đồng/đội/tháng bằng số giờ tiết kiệm sau khi tính thời gian xử lý cảnh báo sai. Với giả định 200.000 đồng/giờ, khách hàng cần tiết kiệm tối thiểu 7,5 giờ để bù chi phí dịch vụ.
 
 **Dữ liệu có rời thiết bị không?** Chế độ cục bộ lưu văn bản ở IndexedDB. Chỉ khi có cấu hình và kỹ sư xác nhận mới gửi tên công tác cùng các đoạn xem trước. Cần quy trình ẩn danh, phân quyền, mã hóa và thỏa thuận lưu trữ trước khi dùng hồ sơ thật.
 
@@ -51,5 +55,3 @@ BidToSite helps construction bid teams screen more opportunities with the same e
 ## Trước khi gửi
 
 Kiểm tra tài khoản đội, tên đội đăng ký, thành viên, ngôn ngữ và yêu cầu định dạng của cổng. Tải tài liệu trực tiếp lên cổng theo trường tương ứng, kiểm tra quyền xem nếu sử dụng đường dẫn chia sẻ. Đối chiếu kỹ các giả định với nhóm. Lưu biên nhận sau khi gửi. Video và slide sử dụng ảnh giao diện, dữ liệu giả lập cùng minh họa cầu do ImageGen tạo cho dự án. [Bảng giấy phép phần mềm](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/blob/main/public/THIRD_PARTY.txt).
-
-
