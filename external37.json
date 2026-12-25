@@ -1,0 +1,71 @@
+{
+  "groups": 351,
+  "calibration": 104,
+  "test": 255,
+  "methods": {
+    "BM25": {
+      "top1": 199,
+      "top3": 227,
+      "fixed_vs_bm25": 0,
+      "lost_vs_bm25": 0
+    },
+    "BidToSite": {
+      "top1": 102,
+      "top3": 156,
+      "fixed_vs_bm25": 5,
+      "lost_vs_bm25": 102
+    },
+    "BidToSite_noNB": {
+      "top1": 179,
+      "top3": 216,
+      "fixed_vs_bm25": 9,
+      "lost_vs_bm25": 29
+    },
+    "TenderRadar": {
+      "top1": 137,
+      "top3": 177,
+      "fixed_vs_bm25": 9,
+      "lost_vs_bm25": 71
+    },
+    "TenderRadar_norm": {
+      "top1": 210,
+      "top3": 226,
+      "fixed_vs_bm25": 13,
+      "lost_vs_bm25": 2
+    },
+    "MiniLM": {
+      "top1": 149,
+      "top3": 185,
+      "fixed_vs_bm25": 14,
+      "lost_vs_bm25": 64
+    },
+    "RRF": {
+      "top1": 175,
+      "top3": 218,
+      "fixed_vs_bm25": 12,
+      "lost_vs_bm25": 36
+    },
+    "BM25_CE": {
+      "top1": 205,
+      "top3": 227,
+      "fixed_vs_bm25": 21,
+      "lost_vs_bm25": 15
+    }
+  },
+  "selective": {
+    "BM25": {
+      "threshold": 50.46281064282473,
+      "correct": 39,
+      "wrong": 3,
+      "withheld": 213,
+      "missing_accepted": 7
+    },
+    "BM25_CE": {
+      "threshold": 7.270385265350342,
+      "correct": 80,
+      "wrong": 2,
+      "withheld": 173,
+      "missing_accepted": 7
+    }
+  }
+}
