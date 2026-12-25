@@ -6,7 +6,7 @@ import {pathToFileURL} from 'node:url'
 import {execFileSync} from 'node:child_process'
 import assert from 'node:assert/strict'
 const root=path.resolve(process.argv[2])
-assert.equal(execFileSync('git',['-C',root,'rev-parse','HEAD'],{encoding:'utf8'}).trim(),process.argv[5]?'bbad7c62b980d6b0680ed918e457801e5a5675b8':'17ce48b300d4905f47b178d7169b618916897eef')
+assert.equal(execFileSync('git',['-C',root,'rev-parse','HEAD'],{encoding:'utf8'}).trim(),process.argv[6]?'a5a60a26d0045d64909a393471ba6193e37a705b':process.argv[5]?'bbad7c62b980d6b0680ed918e457801e5a5675b8':'17ce48b300d4905f47b178d7169b618916897eef')
 const require=createRequire(path.join(root,'package.json'))
 const {createServer}=await import(pathToFileURL(require.resolve('vite')).href)
 const server=await createServer({configFile:false,root,server:{middlewareMode:true,hmr:false,watch:null},optimizeDeps:{noDiscovery:true}})
@@ -31,6 +31,25 @@ try{
    cases.push({calendar:[a.equipment,b.equipment],prices:a.quotation.split('\n'),BidToSite:{schedule:x.warnings,prices:y.warnings,total:y.rows.at(-1)}})
   }
   fs.writeFileSync(process.argv[5],JSON.stringify(cases,null,2))
+ }
+ if(process.argv[6]){
+  const {guarantee,allocate}=await server.ssrLoadModule('/src/preparation.ts')
+  const trials=[]
+  for(const close of ['2027-01-08','2027-01-10'])for(const budget of [6,8]){
+   const [a,b,c]=seed().bids
+   Object.assign(a,{date:close,guaranteeStart:'2027-01-08',guaranteeEnd:'2027-04-07',guaranteeDays:'90'})
+   const inputs=[[a,6,9],[b,4,7],[c,4,6]].map(([item,hours,points])=>{
+    Object.assign(item,{reviewHours:String(hours),priority:String(points)})
+    return {code:item.code,hours,points}
+   })
+   const g=guarantee(a),p=allocate([a,b,c],true,String(budget)).plan
+   const selected=p.picked.map(x=>x.code).sort()
+   assert.equal(g.missing,close.endsWith('08')?0:2)
+   assert.deepEqual(selected,budget===6?['XL-01']:['GT-02','XD-03'])
+   trials.push({close,start:a.guaranteeStart,end:a.guaranteeEnd,days:90,budget,inputs,
+    BidToSite:{due:g.due,missing:g.missing,selected,hours:p.hours,score:p.score}})
+  }
+  fs.writeFileSync(process.argv[6],JSON.stringify(trials,null,2))
  }
  const rows=[],factorial=[]
  for(const mask of [0,1,2,4,8,3,5,6,7,9,10,11,12,13,14,15]){

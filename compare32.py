@@ -11,7 +11,7 @@ def checkout(arg, sha):
     subprocess.run(["git", "-C", str(repo), "diff", "--quiet", "HEAD", "--"], check=True)
     return repo
 
-app = checkout(sys.argv[1], "bbad7c62b980d6b0680ed918e457801e5a5675b8" if len(sys.argv)>5 else "17ce48b300d4905f47b178d7169b618916897eef")
+app = checkout(sys.argv[1], "a5a60a26d0045d64909a393471ba6193e37a705b" if len(sys.argv)>6 else "bbad7c62b980d6b0680ed918e457801e5a5675b8" if len(sys.argv)>5 else "17ce48b300d4905f47b178d7169b618916897eef")
 pcm = checkout(sys.argv[2], "0f7e329e7d858f84f5c1414dac494f7e3deda209")
 lint = checkout(sys.argv[3], "6e1b9592c0020283e356f1ae787ecd83343ba714")
 sys.path[:0] = [str(pcm), str(lint/"src")]
@@ -107,4 +107,56 @@ else:
         output.append({**case,"PCM":labels,"bidlint":raw,"externalDays":overlap,
                        "externalDeltas":deltas,"bidlintWithExternalCalculation":ready})
     assert len(output)==4
-    print(json.dumps(output,ensure_ascii=False,indent=2))
+    if len(sys.argv)==6:
+        print(json.dumps(output,ensure_ascii=False,indent=2))
+        sys.exit(0)
+    assert output==json.loads(Path(__file__).with_name("results34.json").read_text(encoding="utf-8-sig"))
+    from datetime import date, timedelta
+    from itertools import combinations
+    cases=[]
+    for x in json.loads(Path(sys.argv[6]).read_text(encoding="utf8")):
+        close,start,end=[date.fromisoformat(x[k]) for k in ["close","start","end"]]
+        days,budget,inputs=x["days"],x["budget"],x["inputs"]
+        descriptions=["Bảo lãnh dự thầu đủ số ngày yêu cầu từ hạn nộp.",
+                      "Chọn nhóm hồ sơ có tổng điểm ưu tiên lớn nhất trong quỹ giờ."]
+        evidence=[f"Bảo lãnh dự thầu từ {start} đến {end}. Yêu cầu {days} ngày từ hạn nộp {close}.",
+                  f"Nhóm hồ sơ có điểm ưu tiên, quỹ giờ {budget}. "+" / ".join(
+                      "{code} cần {hours} giờ, {points} điểm".format(**r) for r in inputs)]
+        prop=pd.DataFrame([dict(section_id=str(i),section_title=str(i),content_summary=t) for i,t in enumerate(evidence)])
+        m=run_full_match(pd.DataFrame({"requirement_text":descriptions}),prop)
+        labels=m[["matched_section_id","similarity_score","compliance_status"]].values.tolist()
+        assert [v[0] for v in labels]==["0","1"]
+        # Give the parameter comparator directly expressible constraints, including the budget.
+        criteria=[Requirement("start","Letter covers close","start","<=",close.toordinal()),
+                  Requirement("end","Letter still in force at close","end",">=",close.toordinal())]
+        raw=[VendorFact(k,str(v),v.toordinal()) for k,v in zip(["start","end","close"],[start,end,close])]
+        raw.extend([VendorFact("term",str(days),days),VendorFact("capacity",str(budget),budget)])
+        for r in inputs:
+            code=r["code"]
+            criteria.append(Requirement(code,"Individually fits",code+" hours","<=",budget))
+            raw.extend(VendorFact(code+" "+k,str(r[k]),r[k]) for k in ("hours","points"))
+        individual=check(criteria,raw)
+        due=close+timedelta(days=days-1)
+        missing=days-max(0,(min(end,due)-max(start,close)).days+1)
+        options=[]
+        for n in range(len(inputs)+1):
+            for subset in combinations(inputs,n):
+                h=sum(t["hours"] for t in subset)
+                if h<=budget:
+                    options.append((sum(t["points"] for t in subset),n,-h,sorted(t["code"] for t in subset)))
+        score,_,neg_hours,codes=max(options)
+        assert x["BidToSite"]==dict(due=due.strftime("%d/%m/%Y"),missing=missing,
+                                      selected=codes,hours=-neg_hours,score=score)
+        prepared=check([Requirement("expiry","Computed last day","end",">=",due.toordinal()),
+                        Requirement("total","Computed total hours","hours","<=",budget),
+                        Requirement("score","Externally optimized score","score","=",score)],
+                       raw+[VendorFact("hours",str(-neg_hours),-neg_hours),VendorFact("score",str(score),score)])
+        assert prepared==["DEVIATION" if missing else "PASS","PASS","PASS"]
+        cases.append({**x,"PCM":labels,"bidlintSingleConstraints":individual,
+                      "bidlintWithExternalCalculation":prepared})
+    assert len(cases)==4
+    # Conditional arithmetic only. The membership of this set is a human judgment.
+    common=["07","08+09","10","13","14","15","16"]
+    stress=[dict(removed=list(pair),retained=[i for i in common if i not in pair]) for pair in combinations(common,2)]
+    assert len(stress)==21 and all(len(r["retained"])==5 for r in stress)
+    print(json.dumps(dict(trials=cases,denominator=15,pairSensitivity=stress),ensure_ascii=False,indent=2))

@@ -1,0 +1,510 @@
+{
+  "trials": [
+    {
+      "close": "2027-01-08",
+      "start": "2027-01-08",
+      "end": "2027-04-07",
+      "days": 90,
+      "budget": 6,
+      "inputs": [
+        {
+          "code": "XL-01",
+          "hours": 6,
+          "points": 9
+        },
+        {
+          "code": "XD-03",
+          "hours": 4,
+          "points": 7
+        },
+        {
+          "code": "GT-02",
+          "hours": 4,
+          "points": 6
+        }
+      ],
+      "BidToSite": {
+        "due": "07/04/2027",
+        "missing": 0,
+        "selected": [
+          "XL-01"
+        ],
+        "hours": 6,
+        "score": 9
+      },
+      "PCM": [
+        [
+          "0",
+          0.6067,
+          "COMPLIANT"
+        ],
+        [
+          "1",
+          0.6238,
+          "COMPLIANT"
+        ]
+      ],
+      "bidlintSingleConstraints": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "bidlintWithExternalCalculation": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
+    },
+    {
+      "close": "2027-01-08",
+      "start": "2027-01-08",
+      "end": "2027-04-07",
+      "days": 90,
+      "budget": 8,
+      "inputs": [
+        {
+          "code": "XL-01",
+          "hours": 6,
+          "points": 9
+        },
+        {
+          "code": "XD-03",
+          "hours": 4,
+          "points": 7
+        },
+        {
+          "code": "GT-02",
+          "hours": 4,
+          "points": 6
+        }
+      ],
+      "BidToSite": {
+        "due": "07/04/2027",
+        "missing": 0,
+        "selected": [
+          "GT-02",
+          "XD-03"
+        ],
+        "hours": 8,
+        "score": 13
+      },
+      "PCM": [
+        [
+          "0",
+          0.6067,
+          "COMPLIANT"
+        ],
+        [
+          "1",
+          0.6238,
+          "COMPLIANT"
+        ]
+      ],
+      "bidlintSingleConstraints": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "bidlintWithExternalCalculation": [
+        "PASS",
+        "PASS",
+        "PASS"
+      ]
+    },
+    {
+      "close": "2027-01-10",
+      "start": "2027-01-08",
+      "end": "2027-04-07",
+      "days": 90,
+      "budget": 6,
+      "inputs": [
+        {
+          "code": "XL-01",
+          "hours": 6,
+          "points": 9
+        },
+        {
+          "code": "XD-03",
+          "hours": 4,
+          "points": 7
+        },
+        {
+          "code": "GT-02",
+          "hours": 4,
+          "points": 6
+        }
+      ],
+      "BidToSite": {
+        "due": "09/04/2027",
+        "missing": 2,
+        "selected": [
+          "XL-01"
+        ],
+        "hours": 6,
+        "score": 9
+      },
+      "PCM": [
+        [
+          "0",
+          0.6181,
+          "COMPLIANT"
+        ],
+        [
+          "1",
+          0.6238,
+          "COMPLIANT"
+        ]
+      ],
+      "bidlintSingleConstraints": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "bidlintWithExternalCalculation": [
+        "DEVIATION",
+        "PASS",
+        "PASS"
+      ]
+    },
+    {
+      "close": "2027-01-10",
+      "start": "2027-01-08",
+      "end": "2027-04-07",
+      "days": 90,
+      "budget": 8,
+      "inputs": [
+        {
+          "code": "XL-01",
+          "hours": 6,
+          "points": 9
+        },
+        {
+          "code": "XD-03",
+          "hours": 4,
+          "points": 7
+        },
+        {
+          "code": "GT-02",
+          "hours": 4,
+          "points": 6
+        }
+      ],
+      "BidToSite": {
+        "due": "09/04/2027",
+        "missing": 2,
+        "selected": [
+          "GT-02",
+          "XD-03"
+        ],
+        "hours": 8,
+        "score": 13
+      },
+      "PCM": [
+        [
+          "0",
+          0.6181,
+          "COMPLIANT"
+        ],
+        [
+          "1",
+          0.6238,
+          "COMPLIANT"
+        ]
+      ],
+      "bidlintSingleConstraints": [
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS",
+        "PASS"
+      ],
+      "bidlintWithExternalCalculation": [
+        "DEVIATION",
+        "PASS",
+        "PASS"
+      ]
+    }
+  ],
+  "denominator": 15,
+  "pairSensitivity": [
+    {
+      "removed": [
+        "07",
+        "08+09"
+      ],
+      "retained": [
+        "10",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "07",
+        "10"
+      ],
+      "retained": [
+        "08+09",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "07",
+        "13"
+      ],
+      "retained": [
+        "08+09",
+        "10",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "07",
+        "14"
+      ],
+      "retained": [
+        "08+09",
+        "10",
+        "13",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "07",
+        "15"
+      ],
+      "retained": [
+        "08+09",
+        "10",
+        "13",
+        "14",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "07",
+        "16"
+      ],
+      "retained": [
+        "08+09",
+        "10",
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    {
+      "removed": [
+        "08+09",
+        "10"
+      ],
+      "retained": [
+        "07",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "08+09",
+        "13"
+      ],
+      "retained": [
+        "07",
+        "10",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "08+09",
+        "14"
+      ],
+      "retained": [
+        "07",
+        "10",
+        "13",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "08+09",
+        "15"
+      ],
+      "retained": [
+        "07",
+        "10",
+        "13",
+        "14",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "08+09",
+        "16"
+      ],
+      "retained": [
+        "07",
+        "10",
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    {
+      "removed": [
+        "10",
+        "13"
+      ],
+      "retained": [
+        "07",
+        "08+09",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "10",
+        "14"
+      ],
+      "retained": [
+        "07",
+        "08+09",
+        "13",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "10",
+        "15"
+      ],
+      "retained": [
+        "07",
+        "08+09",
+        "13",
+        "14",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "10",
+        "16"
+      ],
+      "retained": [
+        "07",
+        "08+09",
+        "13",
+        "14",
+        "15"
+      ]
+    },
+    {
+      "removed": [
+        "13",
+        "14"
+      ],
+      "retained": [
+        "07",
+        "08+09",
+        "10",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "13",
+        "15"
+      ],
+      "retained": [
+        "07",
+        "08+09",
+        "10",
+        "14",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "13",
+        "16"
+      ],
+      "retained": [
+        "07",
+        "08+09",
+        "10",
+        "14",
+        "15"
+      ]
+    },
+    {
+      "removed": [
+        "14",
+        "15"
+      ],
+      "retained": [
+        "07",
+        "08+09",
+        "10",
+        "13",
+        "16"
+      ]
+    },
+    {
+      "removed": [
+        "14",
+        "16"
+      ],
+      "retained": [
+        "07",
+        "08+09",
+        "10",
+        "13",
+        "15"
+      ]
+    },
+    {
+      "removed": [
+        "15",
+        "16"
+      ],
+      "retained": [
+        "07",
+        "08+09",
+        "10",
+        "13",
+        "14"
+      ]
+    }
+  ]
+}
