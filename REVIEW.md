@@ -1,6 +1,6 @@
 # BidToSite • 17 tiêu chí vòng 1
 
-Đối chiếu [proposal và slide tại 3c925c6](https://github.com/Little-Boy-z-BidToSite/bidtosite-proposal/tree/3c925c6) theo [thang điểm Track 1 của BTC](https://vnptai.io/sovereign-intelligence-now). Cột số trang ghi theo thứ tự tiếng Việt và tiếng Anh. Xem thêm ghi chú và nguồn trong slide.
+Đối chiếu [proposal](BidToSite-Proposal-VI-EN.docx) và [slide](BidToSite-Pitch-VI-EN.pptx) theo [thang điểm Track 1 của BTC](https://vnptai.io/sovereign-intelligence-now). Cột số trang ghi theo thứ tự tiếng Việt và tiếng Anh. Xem thêm ghi chú và nguồn trong slide.
 
 | Tiêu chí | Tối đa | Trang VI / EN | Slide | Bằng chứng và giới hạn |
 |---|---:|---|---|---|
@@ -23,6 +23,8 @@
 | 6.2 Quản trị rủi ro | 5 | 1–3,6 / 8–10,13 | 5–9,19–20 | Có kiểm soát gửi, tách báo cáo và quy trình xóa. Chưa xác thực vai trò hay kiểm chứng lưu giữ ở phía cung cấp. Câu có đủ dấu hiệu vẫn có thể sai nghĩa. |
 
 ## Mốc kiểm tra
+
+- [Kiểm tra lưu ảnh, hủy xóa, xóa và mở lại gói](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/blob/96c87b3deda0ad83e5faf58caab2c2d57466d770/tests/site_browser.py) trên Chromium. Dữ liệu giả lập.
 
 - [Thời hạn công khai và 64 lượt thử phản hồi](PILOT.md) cùng [bản ứng dụng đã kiểm tra](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/a55d6d7). Chưa có kết quả dịch vụ VNPT. Kịch bản đã biết sẽ chạy trên máy. Dùng câu mới nếu cần kiểm thử bộ nối.
 - [Tìm đoạn trên dữ liệu có nhãn bên ngoài](EXPERIMENT.md), [hai HSMT đầu](PUBLIC.md), [tệp thứ ba và OCR](OCR.md). Không dùng số chuỗi tìm được thay cho độ chính xác của trường dữ liệu.

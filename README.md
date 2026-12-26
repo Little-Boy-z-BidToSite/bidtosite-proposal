@@ -4,9 +4,9 @@
 
 ## Bộ tài liệu song ngữ
 
-- [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 14 trang. Tiếng Việt ở trang 1–7, tiếng Anh ở trang 8–14.
+- [Proposal DOCX](BidToSite-Proposal-VI-EN.docx) gồm 14 trang. Tiếng Việt ở trang 1–7, tiếng Anh ở trang 8–14. Trang 1 và 8 có liên kết video, slide, mã nguồn và bảng đối chứng. [PDF để xem nhanh](BidToSite-Proposal-VI-EN.pdf) có cùng nội dung.
 - [Pitch PPTX](BidToSite-Pitch-VI-EN.pptx) gồm 20 slide Việt–Anh, có ghi chú thuyết trình và nguồn.
-- [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 100 giây, Full HD, không lời, có phụ đề Việt–Anh hiển thị sẵn. Cảnh khảo sát bắt đầu ở 00:34. [Phụ đề rời](BidToSite-Demo-VI-EN.srt) dành cho biên tập, không cần tải thêm khi xem.
+- [Demo MP4](BidToSite-Demo-VI-EN.mp4) dài 100 giây, Full HD, không lời, có phụ đề Việt–Anh hiển thị sẵn. [Xem trực tiếp](<https://cdn.jsdelivr.net/gh/Little-Boy-z-BidToSite/bidtosite-proposal@9b6441526e3d833a11a60e15173047bd2344481b/BidToSite-Demo-VI-EN.mp4>). Cảnh khảo sát bắt đầu ở 00:34. [Phụ đề rời](BidToSite-Demo-VI-EN.srt) dành cho biên tập, không cần tải thêm khi xem.
 - [Bảng rà soát 17 tiêu chí](REVIEW.md) ghi rõ trang, slide và giới hạn của từng bằng chứng. [Phép thử PCM và 18 hạng mục mới](TESTS.md) dùng [ứng dụng BidToSite](https://github.com/Little-Boy-z-BidToSite/bidtosite-app).
 
 **Mục 3.2** ở trang 7 và 14, slide 15–16. [Cách đếm và giới hạn](REALITY.md) cho thấy 10/21 việc cho kết quả khác cả PCM và bidlint sau khi gộp cảnh báo tên và phiên bản. Gộp thêm lịch máy với bảo lãnh rồi bác bất kỳ hai việc còn **7/20 (35%)**. Gộp luôn số đêm trước khi bác hai thì còn 6/19 (31,58%). Xem [quy tắc đã chốt](PROTOCOL-39.md) và [16 ca cùng các cặp bị bác](results39.json). Phạm vi là hai bộ xử lý đã thử. BTC chưa xác nhận cách chia việc.
