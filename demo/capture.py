@@ -85,7 +85,7 @@ with sync_playwright() as pw:
     left,right=box.locator('article').all()
     snap('cost',box,left.locator('strong'),left.locator('p').last)
     sign('VT-07')
-    snap('nights',box,right.locator('p').first,right.locator('button'))
+    snap('nights',box,right.locator('p').first,right.get_by_role('button',name='Xác nhận TC-03',exact=True))
     sign('TC-03')
     snap('signed',box,right.locator('small'))
     fill("Mã báo giá hiện hành","BG-02")

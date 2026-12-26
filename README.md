@@ -42,7 +42,7 @@ In a synthetic An Phú Bridge bid, the contractor passes all six identified elig
 
 ## Video và kịch bản trình bày trong 100 giây
 
-[Video song ngữ](BidToSite-Demo-VI-EN.mp4) dùng dữ liệu giả lập của gói cầu An Phú trên [ứng dụng đã kiểm tra](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/cb737f4277c752a69dc32d2cbd0beb9e955de597). Xem thêm [cách dựng và kiểm tra](demo/README.md). Tình huống tương ứng trang 2 và 9 của proposal, slide 5–6. Mỗi đoạn là các trạng thái giao diện đã ghi lại và dựng rút gọn. Thời lượng không dùng để đo tốc độ xử lý.
+[Video song ngữ](BidToSite-Demo-VI-EN.mp4) dùng dữ liệu giả lập của gói cầu An Phú trên [ứng dụng đã kiểm tra](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/e3cff37ed103654b42e1779370df8ae8a43fb0d2). Xem thêm [cách dựng và kiểm tra](demo/README.md). Tình huống tương ứng trang 2 và 9 của proposal, slide 5–6. Mỗi đoạn là các trạng thái giao diện đã ghi lại và dựng rút gọn. Thời lượng không dùng để đo tốc độ xử lý.
 
 | Thời gian | Thao tác và điểm cần quan sát |
 |---|---|

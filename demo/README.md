@@ -1,8 +1,8 @@
 # Dựng lại video BidToSite
 
-Bản 100 giây dùng dữ liệu giả lập và 22 ảnh chụp từ giao diện thực của [bản ứng dụng cb737f4](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/cb737f4277c752a69dc32d2cbd0beb9e955de597). Cảnh cuối trích và dàn lại một phần báo cáo TXT do ứng dụng xuất. Đồng hồ, viền chỉ dẫn và phụ đề được thêm trong lúc dựng. Video không có âm thanh. Phụ đề Việt–Anh hiển thị trực tiếp trong MP4. Tệp SRT để biên tập.
+Bản 100 giây dùng dữ liệu giả lập và 22 ảnh chụp từ giao diện thực của [bản ứng dụng e3cff37](https://github.com/Little-Boy-z-BidToSite/bidtosite-app/tree/e3cff37ed103654b42e1779370df8ae8a43fb0d2). Cảnh cuối trích và dàn lại một phần báo cáo TXT do ứng dụng xuất. Đồng hồ, viền chỉ dẫn và phụ đề được thêm trong lúc dựng. Video không có âm thanh. Phụ đề Việt–Anh hiển thị trực tiếp trong MP4. Tệp SRT để biên tập.
 
-Dùng Node.js 22, Python 3.11, Playwright Chromium, FFmpeg và ffprobe. Máy dựng dùng phông Segoe UI. Trong thư mục ứng dụng chạy `npm ci` rồi `npm run dev` tại 127.0.0.1:5173. Cần có `@napi-rs/canvas` phiên bản 0.1.100 trong thư mục ứng dụng. Bản dựng sử dụng hình cầu và logo của chính dự án.
+Dùng Node.js 22, Python 3.11, Playwright Chromium, FFmpeg và ffprobe. Máy dựng dùng phông Segoe UI. Trong thư mục ứng dụng chạy `npm ci` rồi `npm run build && npm run preview -- --port 5173 --strictPort` tại 127.0.0.1:5173. Cần có `@napi-rs/canvas` phiên bản 0.1.100 trong thư mục ứng dụng. Bản dựng sử dụng hình cầu và logo của chính dự án.
 
 Ví dụ dưới đây chạy từ thư mục gốc kho tài liệu với ứng dụng ở thư mục bên cạnh. Đặt tệp trung gian ngoài kho tài liệu.
 
